@@ -13,7 +13,32 @@
 # Data Wrangling Problems
 # Statistics and Statistical Inference 
 ## Probability & Distributions
-## Statistical Measures of Central tendency, dispersion
+### Exponential Family of Distributions
+#### Gamma
+#### Poisson
+#### Lognormal
+#### Tweedie
+#### Lognormal
+#### Normal
+#### Exponential
+### Chi-Square, F and t
+
+## Hypothesis testing
+### t tests for means, proportions
+### Type of errors
+### Sample Size
+## Metrics
+### Types of correlation
+### Variable Importance
+#### Weight of Evidence
+### Model Validation
+#### RMSE 
+#### Deviance
+#### Gini - Measure of discrimination
+#### Gains Curve
+#### ROC
+
+
 # Supervised Learning Problems
 # Unsupervised Learning Problems
 ## UNIX shell
