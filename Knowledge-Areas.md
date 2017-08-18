@@ -4,10 +4,16 @@
   1. **R** - Language for data transformation,visualization and statistical modeling
   2. **Python** - Language for general purpose scripting, useful in data transformation and statistical modeling for 
   production work
-  3. **Hadoop** - Big data storage and retrieval platform, with map reduce framework for computation
+  3. **Hadoop** - Distributed Storage platform for big data .
+  * HUE as Web UI to see the metadata of Databases, 
+  * data warehouse like querying environments - hive and Impala. Hive works with map reduce framework for querying ad 
+  computation, Impala is a MPP (Massing processing platform).
+  * a file system hdfs, with most often formats used being parquet and avro.
   4. **Spark** - Large Scale and fast computing engine with APIs for R, Python; native language Scala
   * SparkR as a package and
-  * SparklyR as a package exposing users to write data transformation, computation scripts in R syntax
+  * sparklyr as a package exposing users to write data transformation, computation scripts in R syntax. The 
+  transformations using sparklyr can be written with dplyr syntax. 
+     *Transformations can be written in SQL and simply run as spark sql using DBI::DBGetQuery function.
   * PySpark for python
   5. **H2O** - Large scale, fast machine learning platform, suitable for training models on big data.API available for
   R, Python. Can ingest data sources like parquet. The data processing jobs in machine learning implementation are run as
