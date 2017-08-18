@@ -13,11 +13,18 @@
   * SparkR as a package and
   * sparklyr as a package exposing users to write data transformation, computation scripts in R syntax. The 
   transformations using sparklyr can be written with dplyr syntax.    
-      *Transformations can be written in SQL and simply run as spark sql using DBI::DBGetQuery function.
+     * Transformations can be written in SQL and simply run as spark sql using DBI::DBGetQuery function.
+     * Transformation written in dplyr, are converted to sql by a parsing mechanism and then run as spark sql.
+       Hive syntax, defined functions are supported.
   * PySpark for python
-  5. **H2O** - Large scale, fast machine learning platform, suitable for training models on big data.API available for
-  R, Python. Can ingest data sources like parquet. The data processing jobs in machine learning implementation are run as
-  mapreduce jobs.    
+  5. **H2O** - Large scale, fast machine learning platform, suitable for training models on big data.
+  * API available for R, Python. 
+  * Can ingest data sources like parquet. The data processing jobs in machine learning implementation are run as
+    mapreduce jobs.
+  * *sparkling water*, available as a package in R and python, works with spark based implementation of ML computations.   
+    The advantage is that one could directly utilize a spark dataframe created from ETL for modeling, but with h2o package   
+    the h2o frame is different than a spark data frame.
+        
 
 ### Data Wrangling problems
 1. dplyr, tidyr , reshape
