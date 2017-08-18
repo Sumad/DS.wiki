@@ -1,13 +1,13 @@
 > Wiki is Useful to outline the Knowledge areas, where proficiency is required in data science
-# Tools, technologies
-## R - Language for data transformation and statistical modeling
-## Python - Language for general purpose scripting, useful in data transformation and statistical modeling for production 
-## Hadoop - Big data storage and retrieval platform, with map reduce framework for computation
-## Spark - Large Scale and fast computing engine with APIs for R, Python; native language Scala
+  Tools, technologies
+1. R - Language for data transformation and statistical modeling
+2. Python - Language for general purpose scripting, useful in data transformation and statistical modeling for production 
+3. Hadoop - Big data storage and retrieval platform, with map reduce framework for computation
+4. Spark - Large Scale and fast computing engine with APIs for R, Python; native language Scala
 * SparkR as a package and
 * SparklyR as a package exposing users to write data transformation, computation scripts in R syntax
 * PySpark for python
-## H2O
+5. H2O
 
 ### Data Wrangling problems
 1. dplyr, tidyr , reshape
