@@ -1,6 +1,6 @@
  # Wiki Overview
   Wiki is Useful to outline the Knowledge areas, where proficiency is required in data science  
-  ## A. *Tools, Technologies*
+  ## A. **Tools, Technologies**
   1. **R** - Language for data transformation,visualization and statistical modeling
   2. **Python** - Language for general purpose scripting, useful in data transformation and statistical modeling for 
   production work
@@ -24,35 +24,56 @@
   * *sparkling water*, available as a package in R and python, works with spark based implementation of ML computations.   
     The advantage is that one could directly utilize a spark dataframe created from ETL for modeling, but with h2o package   
     the h2o frame is different than a spark data frame.  
+  6. UNIX  
+  * file management  
+  * cron job scheduling  
 
-## B. Machine Learning / Statistical Learning
-1. *Random Variable, Probability, Distributions*
-1.1 Exponential Family of Distributions
-1.1.1 Gamma,  Poisson , Lognormal, Tweedie, Normal, Exponential
-1.1.2 Chi-Square, F and t
+## B. **Machine Learning / Statistical Learning**
+1. **Random Variable, Probability, Distributions**  
+1.1 Family of Distributions   
+   * Expoential - Gamma,  Poisson , Lognormal, Tweedie, Normal, Exponential  
+   * Chi-Square, F and t
+   * Weibull
 
-2. Descriptive Statistics, Visualization and Hypothesis testing
-2.1.1 Measures of central tendency and variation
+2. **Descriptive Statistics, Visualization and Hypothesis testing**   
+2.1.1 Measures of central tendency and variation   
 2.1.2 Statistical Inference   
-   * ANNOVA ,t tests for means, proportions
+   * ANNOVA ,hypothesis tests for means, proportions
    * Type of errors
-   * Sample Size
-## Metrics
-### Types of correlation
-### Variable Importance
-#### Weight of Evidence
-### Model Validation
-#### RMSE 
-#### Deviance
-#### Gini - Measure of discrimination
-#### Gains Curve
-#### ROC
+   * p value and confidence intervals
+   * Sample Size effect on confidence   
+
+3. **Supervised Learning**  
+3.1. *Bias vs Variance, Resampling Approaches*
+3.2  *Parametric Approaches*  
+   * Naive Bayes
+   * Generalized Linear Models   
+   * Splines, GAMs
+3.3 *Non-Parametric Approaches*   
+  * SVMs
+  * Neural Networks
+  * Decision Trees
+  * Bagging, Boosting  
+  * Random Forest, GBM
+3.4 *Metrics used in supervised learning*
+  * Types of correlation  
+  * Variable Importance Metrics  
+  * Weight of Evidence
+  * MSE, RMSE, Deviance
+  * Gini Index and Entropy - Measure of discrimination
+  * Information Gain
+  * Gains Curve  
+  * ROC, Precision/Recall, Sensitivity/Specificity   
+3.5 *Variable selection*  
+  * PCA
+
+4. **Unsupervised Learning**
+  * K-means clustering  
+  * Hierarchical Clustering  
+  * Medoid clustering
+  
 
 
-# Supervised Learning Problems
-# Unsupervised Learning Problems
-## UNIX shell
-## Spark and APIs
 # Books
 ## Intro. to Statistical Learning
 ## Kuhn_Johnson_Applied Predictive Modeling
