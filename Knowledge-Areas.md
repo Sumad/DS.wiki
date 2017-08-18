@@ -23,36 +23,20 @@
     mapreduce jobs.
   * *sparkling water*, available as a package in R and python, works with spark based implementation of ML computations.   
     The advantage is that one could directly utilize a spark dataframe created from ETL for modeling, but with h2o package   
-    the h2o frame is different than a spark data frame.
-        
+    the h2o frame is different than a spark data frame.  
 
-### Data Wrangling problems
-1. dplyr, tidyr , reshape
-2. data.table
-3. xls -Saving to xls worksheets
+## B. Machine Learning / Statistical Learning
+1. *Random Variable, Probability, Distributions*
+1.1 Exponential Family of Distributions
+1.1.1 Gamma,  Poisson , Lognormal, Tweedie, Normal, Exponential
+1.1.2 Chi-Square, F and t
 
-### Plotting uses
-1. ggplot2, gridxtra
-
-### Connections and logging utility examples
-## Python
-# Data Wrangling Problems
-# Statistics and Statistical Inference 
-## Probability & Distributions
-### Exponential Family of Distributions
-#### Gamma
-#### Poisson
-#### Lognormal
-#### Tweedie
-#### Lognormal
-#### Normal
-#### Exponential
-### Chi-Square, F and t
-
-## Hypothesis testing
-### t tests for means, proportions
-### Type of errors
-### Sample Size
+2. Descriptive Statistics, Visualization and Hypothesis testing
+2.1.1 Measures of central tendency and variation
+2.1.2 Statistical Inference   
+   * ANNOVA ,t tests for means, proportions
+   * Type of errors
+   * Sample Size
 ## Metrics
 ### Types of correlation
 ### Variable Importance
@@ -76,5 +60,18 @@
 ## P&C Insurance
 ### Practitioner's guide to GLMs : CAS Anderson et al
 ### GLMs for insurance rating : CAS Marl Goldburd, Anand Khare, Dan Tevet
+        
+
+### Data Wrangling problems
+1. dplyr, tidyr , reshape
+2. data.table
+3. xls -Saving to xls worksheets
+
+### Plotting uses
+1. ggplot2, gridxtra
+
+### Connections and logging utility examples
+## Python
+# Data Wrangling Problems
 
 
