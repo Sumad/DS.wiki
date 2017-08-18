@@ -1,5 +1,5 @@
  # Wiki Overview
-  Wiki is Useful to outline the Knowledge areas, where proficiency is required in data science
+  Wiki is Useful to outline the Knowledge areas, where proficiency is required in data science  
   A. *Tools, technologies*
   1. **R** - Language for data transformation and statistical modeling
   2. **Python** - Language for general purpose scripting, useful in data transformation and statistical modeling for 
