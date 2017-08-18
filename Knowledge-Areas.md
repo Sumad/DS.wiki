@@ -12,7 +12,7 @@
   4. **Spark** - Large Scale and fast computing engine with APIs for R, Python; native language Scala
   * SparkR as a package and
   * sparklyr as a package exposing users to write data transformation, computation scripts in R syntax. The 
-  transformations using sparklyr can be written with dplyr syntax. 
+  transformations using sparklyr can be written with dplyr syntax.    
      *Transformations can be written in SQL and simply run as spark sql using DBI::DBGetQuery function.
   * PySpark for python
   5. **H2O** - Large scale, fast machine learning platform, suitable for training models on big data.API available for
