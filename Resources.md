@@ -9,9 +9,13 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Book - R packages
 
 # Probability, Distributions and Statistical Inference
-* Course - https://projects.iq.harvard.edu/stat110  
-* Course - https://onlinecourses.science.psu.edu/stat414/node/3
-* 
+* Introductory courses using R - 'easy'
+    * https://www.edx.org/course/foundations-data-analysis-part-1-utaustinx-ut-7-11x-0
+    * https://www.edx.org/course/foundations-data-analysis-part-2-utaustinx-ut-7-21x-0
+* Course - https://www.edx.org/course/introduction-probability-science-mitx-6-041x-2#! - 'Hard'
+* Course - https://projects.iq.harvard.edu/stat110  - 'Very comprehensive, hard'
+* Easy Reference from Penn State - https://onlinecourses.science.psu.edu/stat414/node/3
+* A compendium of distributions and their relationships - http://www.math.wm.edu/~leemis/chart/UDR/UDR.html
  
 # Supervised and Unsupervised Learning
 * GLM Books
@@ -29,4 +33,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 # Spark
 * FT
-    * Spark101, Spark201        
+    * Spark101, Spark201    
+
+# MOOC Course comparison    
+* https://www.class-central.com/report/best-machine-learning-courses/
