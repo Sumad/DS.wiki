@@ -69,7 +69,7 @@
     * Hierarchical Clustering  
     * Medoid clustering
           
-5. Deep Learning
+5. **Deep Learning**
 
   
 
