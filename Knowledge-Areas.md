@@ -52,8 +52,7 @@
     * SVM
     * Neural Networks 
     * Decision Trees
-    * Bagging, Boosting  
-    * Random Forest, GBM                  
+    * Ensembles - Bagging, Boosting, Random Forest, GBM                  
 * *Metrics used in supervised learning*  
     * Types of correlation  
     * Variable Importance Metrics  
@@ -70,28 +69,7 @@
     * Hierarchical Clustering  
     * Medoid clustering
           
-
+5. Deep Learning
 
   
-# Books
-## Intro. to Statistical Learning
-## Kuhn_Johnson_Applied Predictive Modeling
-# Industry
-## P&C Insurance
-### Practitioner's guide to GLMs : CAS Anderson et al
-### GLMs for insurance rating : CAS Marl Goldburd, Anand Khare, Dan Tevet
-        
-
-### Data Wrangling problems
-1. dplyr, tidyr , reshape
-2. data.table
-3. xls -Saving to xls worksheets
-
-### Plotting uses
-1. ggplot2, gridxtra
-
-### Connections and logging utility examples
-## Python
-# Data Wrangling Problems
-
 
