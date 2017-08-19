@@ -10,7 +10,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 # Probability, Distributions and Statistical Inference
 * Course - https://projects.iq.harvard.edu/stat110  
-* Reference - https://onlinecourses.science.psu.edu/stat414/node/3
+* Course - https://onlinecourses.science.psu.edu/stat414/node/3
+* 
  
 # Supervised and Unsupervised Learning
 * GLM Books
