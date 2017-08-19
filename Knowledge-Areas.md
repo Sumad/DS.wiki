@@ -30,32 +30,31 @@
 
 ## B. **Machine Learning / Statistical Learning**
 1. **Random Variable, Probability, Distributions**  
-1.1 Family of Distributions 
+* Family of Distributions 
     * Expoential - Gamma,  Poisson , Lognormal, Tweedie, Normal, Exponential  
     * Chi-Square, F and t
     * Weibull
 2. **Descriptive Statistics, Visualization and Hypothesis testing**  
-2.1 Measures of central tendency and variation   
-2.2 Statistical Inference
+* Measures of central tendency and variation   
+* Statistical Inference
     * ANNOVA ,hypothesis tests for means, proportions
     * Type of errors
     * p value and confidence intervals
     * Sample Size effect on confidence   
 3. **Supervised Learning**  
-3.1 *Bias vs Variance, Resampling Approaches*  
-3.2 *Parametric Approaches* 
-    * Naive Bayes  
-    * Generalized Linear Models  
-    * Splines, GAMs       
-  
-3.3 *Non-Parametric Approaches*  
-    * SVMs  
-    * Neural Networks  
+* *Bias vs Variance, Resampling Approaches*  
+* *Parametric Approaches*
+    * GLMs 
+    * Interactions
+    * Splines 
+    * GAMs 
+* *Non-Parametric Approaches*  
+    * SVM
+    * Neural Networks 
     * Decision Trees
     * Bagging, Boosting  
-    * Random Forest, GBM           
-
-3.4 *Metrics used in supervised learning*  
+    * Random Forest, GBM                  
+* *Metrics used in supervised learning*  
     * Types of correlation  
     * Variable Importance Metrics  
     * Weight of Evidence
@@ -63,14 +62,16 @@
     * Gini Index and Entropy - Measure of discrimination
     * Information Gain
     * Gains Curve  
-    * ROC, Precision/Recall, Sensitivity/Specificity   
-
-3.5 *Variable selection*  
-    * PCA
-4. **Unsupervised Learning**
+    * ROC, Precision/Recall, Sensitivity/Specificity 
+*   *Variable selection*  
+    * PCA    
+4.   **Unsupervised Learning**
     * K-means clustering  
     * Hierarchical Clustering  
     * Medoid clustering
+          
+
+
   
 # Books
 ## Intro. to Statistical Learning
