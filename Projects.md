@@ -24,7 +24,7 @@ Note:
 ## Python101
  |SN| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---|---| ---|---|
- |1|Python Syntax + reading| |2| | 9/5/17 | |
+ |1|Python Syntax + reading| |1| | 9/5/17 | |
 |2|Strings and Console Output| |1| | 9/6/17 | |
 |3|Conditionals and Control Flow| |1| | 9/7/17 | |
 |4|Functions| |2| | 9/9/17 | |
@@ -38,9 +38,10 @@ Note:
 
 
 ## Python201
- | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
- |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| | 8/21/17 | |
+|SN | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+|--- |---|---|---|---| ---|---|
+|1 |https://github.com/wesm/pydata-book|11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |22| | 9/21/17 - 10/5/17 | |
+|2 |http://cs231n.github.io/python-numpy-tutorial/|Same topics revised, topics on image processing |3| | 10/16/17 - 10/18/17 | |
 
 ## Spark101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
