@@ -24,7 +24,18 @@ Note:
 ## Python101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| | 8/21/17 | |
+ |Python Syntax + reading| |2| | 9/5/17 | |
+|Strings and Console Output| |1| | 9/6/17 | |
+|Conditionals and Control Flow| |1| | 9/7/17 | |
+|Functions| |2| | 9/9/17 | |
+|Lists & Dictionaries| |1| | 9/10/17 | |
+|Lists and Functions| |2| | 9/12/17 | |
+|Loops| |2| | 9/14/17 | |
+|Advanced Topics in Python| |2| | 9/16/17 | |
+|Introduction to Classes| |2| | 9/18/17 | |
+|File Input and Output| |2| | 9/20/17 | |
+
+
 
 ## Python201
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
