@@ -18,6 +18,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 * A compendium of distributions and their relationships - http://www.math.wm.edu/~leemis/chart/UDR/UDR.html
 * Book - with practical orientation to probability - http://heather.cs.ucdavis.edu/matloff/public_html/probstatbook.html
 * FCAS Book - http://www.casact.org/pubs/monographs/papers/02-Bahnemann.pdf
+* IIM M1 and M4 with books, notes, exercises
  
 # Supervised and Unsupervised Learning
 * GLM Books
