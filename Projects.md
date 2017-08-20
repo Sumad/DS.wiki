@@ -1,4 +1,4 @@
 # SL101
- | Topics | Estimated Hours | Latest Finish | Actual Spent |
- |---|---|---|---| 
- |Probability|10| 8/26/17 | 2|
+ | Topic | Breakdown | Estimated Hours |Actual Hours | Actual Spent |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|---|
+ |Basic Probability| |10| 8/26/17 | 2|
