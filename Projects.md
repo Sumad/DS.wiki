@@ -41,7 +41,21 @@ Note:
 |SN | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
 |--- |---|---|---|---| ---|---|
 |1 |https://github.com/wesm/pydata-book|11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |22| | 9/21/17 - 10/5/17 | |
-|2 |http://cs231n.github.io/python-numpy-tutorial/|Same topics revised, topics on image processing |3| | 10/16/17 - 10/18/17 | |
+|2 |http://cs231n.github.io/python-numpy-tutorial/|numpy revised, topics on image processing |3| | 10/16/17 - 10/18/17 | |
+|3 |http://www.python-course.eu/numpy.php|numpy with problems |1| | 10/19/17| |
+|4 |https://www.labri.fr/perso/nrougier/teaching/numpy/numpy.html|More practice on numpy with problems |2| | 10/21/17| |
+|5 |https://www.datacamp.com/community/tutorials/python-numpy-tutorial#gs.dSx93Kw|practice on numpy arrays |2| | 10/23/17||
+|6 |http://www.gregreda.com/2013/10/26/working-with-pandas-dataframes/|3 notebooks on pandas |6| | 10/26/17||
+|7 |http://nbviewer.jupyter.org/github/fonnesbeck/Bios8366/blob/master/notebooks/Section2_1-Introduction-to-Pandas.ipynb|Another intro to pandas |2| | 10/28/17||
+|8 |http://nbviewer.jupyter.org/github/fonnesbeck/Bios8366/blob/master/notebooks/Section2_2-Data-Wrangling-with-Pandas.ipynb|Data wrangling pandas |2| | 10/30/17||
+|9 |https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python#gs.OKLv7Go|Matplotlib - Intro |2| | 11/2/17||
+|10 https://www.datascience.com/blog/learn-data-science-intro-to-data-visualization-in-matplotlib|Matplotlib - use in examining a data set |2| | 11/4/17||
+|11 |https://www.labri.fr/perso/nrougier/teaching/matplotlib/|Matplotlib - more details |2| | 11/5/17||
+|12 |http://nbviewer.jupyter.org/github/fonnesbeck/Bios8366/blob/master/notebooks/Section2_3-Plotting-and-Visualization.ipynb|Plotting with pandas |2| | 11/8/17||
+
+
+
+
 
 ## Spark101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
