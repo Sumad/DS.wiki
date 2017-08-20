@@ -40,3 +40,6 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 # MOOC Course comparison    
 * https://www.class-central.com/report/best-machine-learning-courses/
+
+# Kaggle 
+* https://www.kaggle.com/c/house-prices-advanced-regression-techniques - # EDA, Advanced Regression, R and Python libraries 
