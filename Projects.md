@@ -22,7 +22,8 @@ Note:
  
 
 ## Python101 
-Mostly Covers getting familiar with the syntax
+Mostly Covers getting familiar with the syntax   
+
  |SN| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---|---| ---|---|
  |1|Python Syntax + reading| |1| | 9/5/17 | |
@@ -36,10 +37,9 @@ Mostly Covers getting familiar with the syntax
 |9|Introduction to Classes| |2| | 9/18/17 | |
 |10|File Input and Output| |2| | 9/20/17 | |
 
+## Python201  
+Cover data read, clean, visualize part of the modeling workflow  
 
-
-## Python201
-Cover data read, clean, visualize part of the modeling workflow
 |SN | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
 |--- |---|---|---|---| ---|---|
 |1 | [11 tutorials](https://github.com/wesm/pydata-book) |11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |22| | 9/21/17 - 10/5/17 | |
