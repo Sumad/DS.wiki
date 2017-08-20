@@ -21,7 +21,8 @@ Note:
 | Take test, Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||9/4/17||
  
 
-## Python101
+## Python101 
+Mostly Covers getting familiar with the syntax
  |SN| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---|---| ---|---|
  |1|Python Syntax + reading| |1| | 9/5/17 | |
@@ -38,6 +39,7 @@ Note:
 
 
 ## Python201
+Cover data read, clean, visualize part of the modeling workflow
 |SN | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
 |--- |---|---|---|---| ---|---|
 |1 | [11 tutorials](https://github.com/wesm/pydata-book) |11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |22| | 9/21/17 - 10/5/17 | |
