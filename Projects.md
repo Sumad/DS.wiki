@@ -16,7 +16,10 @@ Note:
 ## SL201
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| | 8/21/17 | |
+ |Simple LR|Intro, LR Assumptions |2| | 8/30/17 | |
+ |Logistic Regression|Basics, Interpretation,Testing Model |3| | 9/3/17 | |
+| Take test, Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||9/4/17||
+ 
 
 ## Python101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
