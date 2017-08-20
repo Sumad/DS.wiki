@@ -33,6 +33,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 # Python 
 * FT
     * Python101, Python201
+* Pandas Cheat Sheet - https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view
 
 # Spark
 * FT
@@ -43,3 +44,6 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 # Kaggle 
 * https://www.kaggle.com/c/house-prices-advanced-regression-techniques - # EDA, Advanced Regression, R and Python libraries 
+
+# All encompassing data science resources
+* Chris Albon Blog on ML, code snippets oriented to solve small pieces of problems in modeling workflow, given in R, python,  - https://chrisalbon.com/#Blog
