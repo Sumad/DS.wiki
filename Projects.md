@@ -49,9 +49,14 @@ Note:
 |7 |http://nbviewer.jupyter.org/github/fonnesbeck/Bios8366/blob/master/notebooks/Section2_1-Introduction-to-Pandas.ipynb|Another intro to pandas |2| | 10/28/17||
 |8 |http://nbviewer.jupyter.org/github/fonnesbeck/Bios8366/blob/master/notebooks/Section2_2-Data-Wrangling-with-Pandas.ipynb|Data wrangling pandas |2| | 10/30/17||
 |9 |https://www.datacamp.com/community/tutorials/matplotlib-tutorial-python#gs.OKLv7Go|Matplotlib - Intro |2| | 11/2/17||
-|10 https://www.datascience.com/blog/learn-data-science-intro-to-data-visualization-in-matplotlib|Matplotlib - use in examining a data set |2| | 11/4/17||
+|10 | https://www.datascience.com/blog/learn-data-science-intro-to-data-visualization-in-matplotlib|Matplotlib - use in examining a data set |2| | 11/4/17||
 |11 |https://www.labri.fr/perso/nrougier/teaching/matplotlib/|Matplotlib - more details |2| | 11/5/17||
 |12 |http://nbviewer.jupyter.org/github/fonnesbeck/Bios8366/blob/master/notebooks/Section2_3-Plotting-and-Visualization.ipynb|Plotting with pandas |2| | 11/8/17||
+|13 |http://nbviewer.jupyter.org/github/gjreda/pydata2014nyc/blob/master/demo.ipynb|Translating SQL to pandas |2| | 11/10/17||
+|14 |http://tomaugspurger.github.io/modern-1.html|Modern Pandas - part 1 and 2 |3| | 11/14/17||
+|15 |http://pbpython.com/excel-pandas-comp.html| Excel tasks in pandas |1| | 11/15/17||
+|16 |http://pbpython.com/excel-pandas-comp-2.html|Excel tasks in pandas -pat2 |2| | 11/17/17||
+
 
 
 
