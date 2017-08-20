@@ -22,18 +22,18 @@ Note:
  
 
 ## Python101
- | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
- |---|---|---|---| ---|---|
- |Python Syntax + reading| |2| | 9/5/17 | |
-|Strings and Console Output| |1| | 9/6/17 | |
-|Conditionals and Control Flow| |1| | 9/7/17 | |
-|Functions| |2| | 9/9/17 | |
-|Lists & Dictionaries| |1| | 9/10/17 | |
-|Lists and Functions| |2| | 9/12/17 | |
-|Loops| |2| | 9/14/17 | |
-|Advanced Topics in Python| |2| | 9/16/17 | |
-|Introduction to Classes| |2| | 9/18/17 | |
-|File Input and Output| |2| | 9/20/17 | |
+ |SN| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---|---| ---|---|
+ |1|Python Syntax + reading| |2| | 9/5/17 | |
+|2|Strings and Console Output| |1| | 9/6/17 | |
+|3|Conditionals and Control Flow| |1| | 9/7/17 | |
+|4|Functions| |2| | 9/9/17 | |
+|5|Lists & Dictionaries| |1| | 9/10/17 | |
+|6|Lists and Functions| |2| | 9/12/17 | |
+|7|Loops| |2| | 9/14/17 | |
+|8|Advanced Topics in Python| |2| | 9/16/17 | |
+|9|Introduction to Classes| |2| | 9/18/17 | |
+|10|File Input and Output| |2| | 9/20/17 | |
 
 
 
