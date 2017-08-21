@@ -60,14 +60,18 @@ Cover data read, clean, visualize part of the modeling workflow
 |16 |[Pandas and Excel2](http://pbpython.com/excel-pandas-comp-2.html)|Excel tasks in pandas -pat2 |2| | 11/17/17||
 
 
+## Spark101  
+https://cognitiveclass.ai/courses/what-is-spark/  
+Python 101 and 201 should be completed before, special focus on functional programming
 
-
-
-
-## Spark101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| | 8/21/17 | |
+ |Module 1 - Introduction to Spark |Overview of spark, install, scala and python overview |2| | 11/20/17 | |
+|Module 2 - RDDs and Data Frames |How to create RDDs |2| | 11/22/17 | |
+|Module 3 - Spark application programming|Lauch spark, submit spark jobs |2| | 11/24/17 | |
+|Module 4 - Introduction to Spark libraries | |2| | 11/26/17 | |
+|Module 5 - Spark configuration, monitoring and tuning |Understand spark cluster, configuring environment variables, logging properties, spark properties, monitoring jobs from UI, consideration for tuning performance |2| | 11/28/17 | |
+
 
 ## Spark201
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
