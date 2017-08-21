@@ -76,4 +76,4 @@ Python 101 and 201 should be completed before, special focus on functional progr
 ## Spark201
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| | 8/21/17 | |
+ |Coursera - https://www.coursera.org/learn/scala-spark-big-data|1. parired RDDs and reduce operations; 2.Partitioning and shuffling, cost of moving data to cluster; 3. Spark SQL, use on Data frames|4 weeks| | 12/28/17 | |
