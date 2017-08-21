@@ -4,7 +4,7 @@ Note:
 * on thinking about some projects as programs. Covering a book could be thought as a program, as it will take longer than covering a course, one could expect more depth and coverage of problems. So, recommendation is to treat a chapter as a project.
 * Directory structure could be created for a program in 'master', the directory is updated with the contents of the project.
 
-## SL101
+## SL101 & R101 & R201
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Probability|Basic Probability, Baye's theorem |2| | 8/21/17 | |
@@ -13,7 +13,25 @@ Note:
 |  Hypothesis Testing |Formulation, statistics used,p values and errors | 3| |8/27/17 | |
 | Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||8/28/17||
 
-## SL201
+## R101
+| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|
+ |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| | 8/22/17 | |
+|Control Structures|Loops, Apply functions |3| | 8/23/17 | |
+|User defined functions| |3| | 8/25/17 | |
+|Visualization|Bar charts, scatter plots, line charts, box plots |3| | 8/27/17 | |
+
+
+## R201
+| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|
+ |dplyr|dplyr 1,2,3 |3| | 8/29/17 | |
+|tidyr|tidyr 1,2,3 |4| | 9/2/17 | |
+|data.table|data.table 1,2,3,4 |4| | 9/6/17 | |
+|ggplot|ggplot2 1,2,3 |3| | 9/9/17 | |
+|take test; Critique|Good ; Areas for more breadth (more packages) and depth (examples with more complex scenarios), identify resources |2| | 9/11/17 | |
+
+## SL201 & R301
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Simple LR|Intro, LR Assumptions |2| | 8/30/17 | |
