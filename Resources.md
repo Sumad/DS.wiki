@@ -3,6 +3,9 @@ Resources would be books, papers, courses. These resources would help in enhanci
 These resources should be covered in time boxed projects.We should be able to create a project with each resource mentioned.
 
 # R
+## R style guide - https://google.github.io/styleguide/Rguide.xml
+* FT
+    * 101R, 102R, 103R
 * Book -R for data science
 * Book - Advanced R
 * Book - The ggplot2 book
