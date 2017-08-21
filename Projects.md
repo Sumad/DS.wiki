@@ -44,7 +44,11 @@ Note:
 ## R301
 | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |dplyr|dplyr 1,2,3 |3| | 8/29/17 | |
+ |M6 Time Series Notes|dplyr 1,2,3 |3| | 8/29/17 | |
+|OT Book|dplyr 1,2,3 |3| | 8/29/17 | |
+|Walmart Case|dplyr 1,2,3 |3| | 8/29/17 | |
+|Intracart Case|dplyr 1,2,3 |3| | 8/29/17 | |
+|Zillow|dplyr 1,2,3 |3| | 8/29/17 | |
  ---
 
 ## Python101 & ISL & Kuhn
