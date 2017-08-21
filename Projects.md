@@ -3,10 +3,10 @@ Well defined scope of work, completed with minimum inter dependencies with other
 Note:
 * on thinking about some projects as programs. Covering a book could be thought as a program, as it will take longer than covering a course, one could expect more depth and coverage of problems. So, recommendation is to treat a chapter as a project.
 * Directory structure could be created for a program in 'master', the directory is updated with the contents of the project.
-
+---
 ## SL101 & R101 & R201  
 
-# SL101
+## SL101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Probability|Basic Probability, Baye's theorem |2| | 8/21/17 | |
@@ -31,10 +31,10 @@ Note:
 |data.table|data.table 1,2,3,4 |4| | 9/6/17 | |
 |ggplot|ggplot2 1,2,3 |3| | 9/9/17 | |
 |take test; Critique|Good ; Areas for more breadth (more packages) and depth (examples with more complex scenarios), identify resources |2| | 9/11/17 | |
-
+---
 ## SL201 & R301  
 
-#SL201
+# SL201    
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Simple LR|Intro, LR Assumptions |2| | 8/30/17 | |
@@ -45,7 +45,7 @@ Note:
 | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |dplyr|dplyr 1,2,3 |3| | 8/29/17 | |
- 
+ ---
 
 ## Python101 & ISL & Kuhn
 # Python101
