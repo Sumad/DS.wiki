@@ -9,7 +9,7 @@ Note:
 ## SL101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| 2 | 8/21/17 | |
+ |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 | 8/21/17 | |
  | Descriptive Stats | | 2|  |8/22/17 | |
 |  Probability Distributions |Discreet - Binomial; Poisson, Continuous - Normal,ChiSquare,F,T;CLT | 5| |8/25/17 | |
 |  Hypothesis Testing |Formulation, statistics used,p values and errors | 3| |8/27/17 | |
@@ -20,7 +20,7 @@ Note:
  |---|---|---|---| ---|---|
  |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| | 8/22/17 | |
 |Control Structures|Loops, Apply functions |3| | 8/23/17 | |
-|User defined functions| |3| | 8/25/17 | |
+|User defined functions| |3| 0.5 | 8/25/17 | |
 |Visualization|Bar charts, scatter plots, line charts, box plots |3| | 8/27/17 | |
 
 ## R201
