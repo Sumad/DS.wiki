@@ -9,7 +9,7 @@ Note:
 ## SL101
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 | 8/21/17 | |
+ |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 +1 + 1 | 8/21/17 | 8/26/17|
  | Descriptive Stats | | 2|  |8/22/17 | |
 |  Probability Distributions |Discreet - Binomial; Poisson, Continuous - Normal,ChiSquare,F,T;CLT | 5| |8/25/17 | |
 |  Hypothesis Testing |Formulation, statistics used,p values and errors | 3| |8/27/17 | |
