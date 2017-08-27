@@ -42,11 +42,16 @@ These resources should be covered in time boxed projects.We should be able to cr
 * FT
     * Spark101, Spark201    
 
-# MOOC Course comparison    
+# Git and Github 
+* Using R markdown - http://r4ds.had.co.nz/communicate-intro.html
+* Using with R - http://happygitwithr.com/rmd-test-drive.html. 
+* Examples of using rmarkdown - http://happygitwithr.com/rmd-test-drive.html
+# Miscellaneous
+## MOOC Course comparison    
 * https://www.class-central.com/report/best-machine-learning-courses/
 
-# Kaggle 
+## Kaggle 
 * https://www.kaggle.com/c/house-prices-advanced-regression-techniques - # EDA, Advanced Regression, R and Python libraries 
 
-# All encompassing data science resources
+## All encompassing data science resources
 * Chris Albon Blog on ML, code snippets oriented to solve small pieces of problems in modeling workflow, given in R, python,  - https://chrisalbon.com/#Blog
