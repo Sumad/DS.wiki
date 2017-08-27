@@ -29,6 +29,7 @@
   * cron job scheduling  
 
   7. **Git and Github**
+  * Reproducible research, reproduce work done in R on GitHub, use for publishing reports, on web, for presentations
 
 ## B. **Machine Learning / Statistical Learning**
 1. **Random Variable, Probability, Distributions**  
@@ -74,4 +75,3 @@
 5. **Deep Learning**
 
   
-
