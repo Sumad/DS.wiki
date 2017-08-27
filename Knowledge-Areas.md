@@ -28,6 +28,8 @@
   * file management  
   * cron job scheduling  
 
+  7. **Git and Github**
+
 ## B. **Machine Learning / Statistical Learning**
 1. **Random Variable, Probability, Distributions**  
 * Family of Distributions 
