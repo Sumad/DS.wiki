@@ -47,7 +47,8 @@
 3. **Supervised Learning**  
 * *Bias vs Variance, Resampling Approaches*  
 * *Parametric Approaches*
-    * GLMs 
+    * GLMs
+    1. What are difference Loss functions or Deviance functions based on distributions 
     * Interactions
     * Splines 
     * GAMs 
