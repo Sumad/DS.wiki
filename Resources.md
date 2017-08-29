@@ -32,6 +32,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 * FT  
     * SL101, SL102
     * USL101, USL102, USL103
+* Penn State Course https://onlinecourses.science.psu.edu/statprogram/programs 
+   * Access as https://onlinecourses.science.psu.edu/stat<>
 
 # Python 
 * FT
