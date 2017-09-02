@@ -6,10 +6,28 @@ These resources should be covered in time boxed projects.We should be able to cr
 ## R style guide - https://google.github.io/styleguide/Rguide.xml
 * FT
     * 101R, 102R, 103R
-* Book -R for data science
-* Book - Advanced R
-* Book - The ggplot2 book
-* Book - R packages
+* Books
+  * R in Action
+  * R for data science
+  * Advanced R
+  * The ggplot2 book
+  * R packages
+
+* Tutorials
+- Dept. of Math Georgia - http://www.cyclismo.org/tutorial/R/index.html : Quick Tutorial with examples of common workflows with data, exploration and plotting, modeling
+
+* Quick Reference
+- http://www.cookbook-r.com : Workflow or scenario based examples
+
+* Organization of R functions with examples
+
+* Blogs
+- https://peerj.com/preprints/3180/
+
+* Articles
+
+* R Search Engine
+- https://r-dir.com
 
 # Probability, Distributions and Statistical Inference
 * Introductory courses using R - 'easy'
