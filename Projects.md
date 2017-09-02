@@ -7,6 +7,9 @@ Note:
 ## SL101 & R101 & R201  
 
 ## SL101
+### Add'l resources 
+- https://onlinecourses.science.psu.edu/stat414/node/3
+- http://www.math.wm.edu/~leemis/chart/UDR/UDR.html
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 +1 + 1 | 8/21/17 | 8/26/17|
