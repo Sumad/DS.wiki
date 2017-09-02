@@ -10,6 +10,7 @@ Note:
 ### Add'l resources 
 - https://onlinecourses.science.psu.edu/stat414/node/3
 - http://www.math.wm.edu/~leemis/chart/UDR/UDR.html
+
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 +1 + 1 | 8/21/17 | 8/26/17|
@@ -19,7 +20,9 @@ Note:
 | Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||8/28/17||
 
 ## R101
-### Add'l Resources - R in Action
+### Add'l Resources 
+- R in Action
+
 | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| 0.5| 8/22/17 | |
@@ -28,7 +31,9 @@ Note:
 |Visualization|Bar charts, scatter plots, line charts, box plots |3| | 8/27/17 | |
 
 ## R201
-### Add'l Resources - R in Action
+### Add'l Resources 
+- R in Action
+
 | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |dplyr|dplyr 1,2,3 |3| | 8/29/17 | |
