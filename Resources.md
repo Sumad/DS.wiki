@@ -33,9 +33,9 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Organization of R functions with examples from data management, plotting, modeling
   - http://www.endmemo.com/program/R/
 
-* Blogs
-  [] https://peerj.com/preprints/3180/ []
-  [] Fantasy Football in R : http://fantasyfootballanalytics.net/2014/01/why-r-is-better-than-excel.html
+* Blogs 
+  - [] https://peerj.com/preprints/3180/ []
+  - [] Fantasy Football in R : http://fantasyfootballanalytics.net/2014/01/why-r-is-better-than-excel.html
     
 
 * Articles
