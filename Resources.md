@@ -14,10 +14,11 @@ These resources should be covered in time boxed projects.We should be able to cr
   * R packages
 
 * Tutorials
-- Dept. of Math Georgia - http://www.cyclismo.org/tutorial/R/index.html : Quick Tutorial with examples of common workflows with data, exploration and plotting, modeling
+  - Dept. of Math Georgia - http://www.cyclismo.org/tutorial/R/index.html : Quick Tutorial with examples of common workflows with data, exploration and plotting, modeling
 
 * Quick Reference
-- http://www.cookbook-r.com : Workflow or scenario based examples
+  - Website for R in Action : http://www.statmethods.net/index.html
+  - http://www.cookbook-r.com : Workflow or scenario based examples
 
 * Organization of R functions with examples
 
