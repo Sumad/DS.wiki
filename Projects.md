@@ -16,6 +16,7 @@ Note:
 | Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||8/28/17||
 
 ## R101
+### Add'l Resources - R in Action
 | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| 0.5| 8/22/17 | |
@@ -24,6 +25,7 @@ Note:
 |Visualization|Bar charts, scatter plots, line charts, box plots |3| | 8/27/17 | |
 
 ## R201
+### Add'l Resources - R in Action
 | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |dplyr|dplyr 1,2,3 |3| | 8/29/17 | |
