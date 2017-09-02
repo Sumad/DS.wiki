@@ -18,7 +18,7 @@ Note:
 ## R101
 | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| | 8/22/17 | |
+ |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| 0.5| 8/22/17 | |
 |Control Structures|Loops, Apply functions |3| | 8/23/17 | |
 |User defined functions| |3| 0.5 | 8/25/17 | |
 |Visualization|Bar charts, scatter plots, line charts, box plots |3| | 8/27/17 | |
