@@ -15,12 +15,15 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 * Tutorials
   - Dept. of Math Georgia - http://www.cyclismo.org/tutorial/R/index.html : Quick Tutorial with examples of common workflows with data, exploration and plotting, modeling
+  - Vast coverage,esp. of regression methods and nuances in modeling : http://ww2.coastal.edu/kingw/statistics/R-tutorials/index.html
 
 * Quick Reference
   - Website for R in Action : http://www.statmethods.net/index.html
   - http://www.cookbook-r.com : Workflow or scenario based examples
+  - A holistic R reference card to find functions, parameters for data manipulation, statistical inference, modeling functions, string functions, date time etc - https://cran.r-project.org/doc/contrib/Short-refcard.pdf
 
-* Organization of R functions with examples
+* Organization of R functions with examples from data management, plotting, modeling
+  - http://www.endmemo.com/program/R/
 
 * Blogs
 - https://peerj.com/preprints/3180/
