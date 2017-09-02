@@ -16,24 +16,35 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Tutorials
   - Dept. of Math Georgia - http://www.cyclismo.org/tutorial/R/index.html : Quick Tutorial with examples of common workflows with data, exploration and plotting, modeling
   - Vast coverage,esp. of regression methods and nuances in modeling : http://ww2.coastal.edu/kingw/statistics/R-tutorials/index.html
+  - https://www.princeton.edu/politics/about/file-repository/public/handout1.pdf , 
+    https://www.princeton.edu/politics/about/file-repository/public/handout2.pdf ,    
+    https://www.princeton.edu/politics/about/file-repository/public/handout3.pdf
+  - R by examples, covers advanced probability, stats.,regression, time series :    
+    http://www.mayin.org/ajayshah/KB/R/index.html 
 
 * Quick Reference
   - Website for R in Action : http://www.statmethods.net/index.html
   - http://www.cookbook-r.com : Workflow or scenario based examples
   - A holistic R reference card to find functions, parameters for data manipulation, statistical inference, modeling functions, string functions, date time etc - https://cran.r-project.org/doc/contrib/Short-refcard.pdf
 
+
+* Search new packages for solution to problems , get an overview with examples
+  - https://www.rdocumentation.org
 * Organization of R functions with examples from data management, plotting, modeling
   - http://www.endmemo.com/program/R/
 
 * Blogs
-- https://peerj.com/preprints/3180/
+  [] https://peerj.com/preprints/3180/ []
+  [] Fantasy Football in R : http://fantasyfootballanalytics.net/2014/01/why-r-is-better-than-excel.html
+    
 
 * Articles
 
 * R Search Engine
-- https://r-dir.com
+  - https://r-dir.com
 
 # Probability, Distributions and Statistical Inference
+* Probability and basic stats. concepts with interesting graphics - http://www.mathsisfun.com/data/correlation.html
 * Introductory courses using R - 'easy'
     * https://www.edx.org/course/foundations-data-analysis-part-1-utaustinx-ut-7-11x-0
     * https://www.edx.org/course/foundations-data-analysis-part-2-utaustinx-ut-7-21x-0
