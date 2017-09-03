@@ -19,11 +19,9 @@ These resources should be covered in time boxed projects.We should be able to cr
   - [ ] Vast coverage,esp. of regression methods and nuances in modeling :  
         [kingw](http://ww2.coastal.edu/kingw/statistics/R-tutorials/index.html)
   - [ ] Princeton handouts for practice 
-        - https://www.princeton.edu/politics/about/file-repository/public/handout1.pdf 
-
-        - https://www.princeton.edu/politics/about/file-repository/public/handout2.pdf 
-
-        - https://www.princeton.edu/politics/about/file-repository/public/handout3.pdf
+         https://www.princeton.edu/politics/about/file-repository/public/handout1.pdf,
+         https://www.princeton.edu/politics/about/file-repository/public/handout2.pdf,   
+         https://www.princeton.edu/politics/about/file-repository/public/handout3.pdf
   - R by examples, covers advanced probability, stats.,regression, time series :    
     [ajayshah](http://www.mayin.org/ajayshah/KB/R/index.html) 
   - Organization of R functions with examples from data management, plotting, modeling: 
@@ -36,7 +34,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 
 * Search new packages for solution to problems , get an overview with examples
-  - Awesome view of packages by areas, like Machine Learning, Probability Distributions, Medical Imaging and what not.. http://www.rpackages.io/views
+  - 🥇 Awesome view of packages by areas, like Machine Learning, Probability Distributions, NLP, Time series, Medical Imaging and what not. First place to go to http://www.rpackages.io/views
   - https://www.rdocumentation.org
  
 
