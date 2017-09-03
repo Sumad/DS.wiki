@@ -12,6 +12,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Advanced R
   * The ggplot2 book
   * R packages
+  * [Using GitHub with R](http://happygitwithr.com)
 
 * Tutorials
   - [ ] Dept. of Math Georgia - Quick Tutorial with examples of common workflows with data, exploration and      
