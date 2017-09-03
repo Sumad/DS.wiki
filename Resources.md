@@ -14,11 +14,11 @@ These resources should be covered in time boxed projects.We should be able to cr
   * R packages
 
 * Tutorials
-  - Dept. of Math Georgia - http://www.cyclismo.org/tutorial/R/index.html : Quick Tutorial with examples of common workflows with data, exploration and plotting, modeling
-  - Vast coverage,esp. of regression methods and nuances in modeling : http://ww2.coastal.edu/kingw/statistics/R-tutorials/index.html
-  - https://www.princeton.edu/politics/about/file-repository/public/handout1.pdf , 
-    https://www.princeton.edu/politics/about/file-repository/public/handout2.pdf ,    
-    https://www.princeton.edu/politics/about/file-repository/public/handout3.pdf
+  - [ ] Dept. of Math Georgia - http://www.cyclismo.org/tutorial/R/index.html : Quick Tutorial with examples of common workflows with data, exploration and plotting, modeling
+  - [ ] Vast coverage,esp. of regression methods and nuances in modeling : http://ww2.coastal.edu/kingw/statistics/R-tutorials/index.html
+  - [ ] https://www.princeton.edu/politics/about/file-repository/public/handout1.pdf , 
+    [ ] https://www.princeton.edu/politics/about/file-repository/public/handout2.pdf ,    
+    [ ] https://www.princeton.edu/politics/about/file-repository/public/handout3.pdf
   - R by examples, covers advanced probability, stats.,regression, time series :    
     http://www.mayin.org/ajayshah/KB/R/index.html 
 
@@ -33,7 +33,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Organization of R functions with examples from data management, plotting, modeling
   - http://www.endmemo.com/program/R/
 
-* Blogs 
+* Blogs, good sites  
   - [ ] https://peerj.com/preprints/3180/ 
   - [ ] Fantasy Football in R : http://fantasyfootballanalytics.net/2014/01/why-r-is-better-than-excel.html
     
