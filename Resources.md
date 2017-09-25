@@ -86,6 +86,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 # Git and Github 
 * Using R markdown - http://r4ds.had.co.nz/communicate-intro.html
 * Using with R - http://happygitwithr.com/rmd-test-drive.html. 
+* Math equations in R markdown - http://www.stat.cmu.edu/~cshalizi/rmarkdown/#including-code. 
+  Use online latex - http://www.codecogs.com
 * Examples of using rmarkdown - http://happygitwithr.com/rmd-test-drive.html
 # Miscellaneous
 ## MOOC Course comparison    
