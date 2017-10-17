@@ -10,9 +10,9 @@
   computation, Impala is a MPP (Massing parallel processing platform).
   * a file system hdfs, with most often formats used being parquet and avro.
   4. **Spark** - Large Scale and fast computing engine with APIs for R, Python; native language Scala
-  * SparkR as a package and
-  * sparklyr as a package exposing users to write data transformation, computation scripts in R syntax. The 
-  transformations using sparklyr can be written with dplyr syntax.    
+  * SparkR as a package developed by Apache and
+  * sparklyr as a package developed by Revoution R exposing users to write data transformation, computation scripts in R 
+    syntax. The transformations using sparklyr can be written with dplyr syntax.    
      * Transformations can be written in SQL and simply run as spark sql using DBI::DBGetQuery function.
      * Transformation written in dplyr, are converted to sql by a parsing mechanism and then run as spark sql.
        Hive syntax, defined functions are supported.
