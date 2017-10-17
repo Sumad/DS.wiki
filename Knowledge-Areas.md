@@ -7,7 +7,7 @@
   3. **Hadoop** - Distributed Storage platform for big data .
   * HUE as Web UI to see the metadata of Databases, 
   * data warehouse like querying environments - hive and Impala. Hive works with map reduce framework for querying ad 
-  computation, Impala is a MPP (Massing processing platform).
+  computation, Impala is a MPP (Massing parallel processing platform).
   * a file system hdfs, with most often formats used being parquet and avro.
   4. **Spark** - Large Scale and fast computing engine with APIs for R, Python; native language Scala
   * SparkR as a package and
