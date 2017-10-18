@@ -43,9 +43,10 @@ Note:
 ## SL201 & R301  
 
 # SL201    
+Add'l Resources : IIM M3 slides
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |Simple LR|Intro, LR Assumptions |2| | 8/30/17 | |
+ |LR| |8| | 10/20/17 | |
  |Logistic Regression|Basics, Interpretation,Testing Model |3| | 9/3/17 | |
 | Take test, Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||9/4/17||
 
