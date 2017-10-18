@@ -44,6 +44,7 @@ Note:
 
 # SL201    
 Add'l Resources : IIM M3 slides
+
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |LR| |8| | 10/20/17 | |
