@@ -8,16 +8,14 @@ Note:
 
 ## SL101
 ### Add'l resources 
-- https://onlinecourses.science.psu.edu/stat414/node/3
-- http://www.math.wm.edu/~leemis/chart/UDR/UDR.html
 
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
  |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 +1 + 1 | 8/21/17 | 8/26/17|
  | Descriptive Stats | | 2| 0.25 |8/22/17 | 8/26/17|
-|  Probability Distributions |Discreet - Binomial; Poisson, Continuous - Normal,ChiSquare,F,T;CLT | 5| 0.5|8/25/17 | |
-|  Hypothesis Testing |Formulation, statistics used,p values and errors | 3| |8/27/17 | |
-| Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||8/28/17||
+|  Probability Distributions |Discreet - Binomial; Poisson, Continuous - Normal,ChiSquare,F,T;CLT | 5| 0.5+10|8/25/17 |9/10/17 |
+|  Hypothesis Testing |Formulation, statistics used,p values and errors | 3|10 |8/27/17 |9/30/2017 |
+| Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||8/28/17|10/18/17|
 
 ## R101
 ### Add'l Resources 
