@@ -49,6 +49,26 @@ These resources should be covered in time boxed projects.We should be able to cr
 * R Search Engine
   - https://r-dir.com
 
+
+# Python 
+* FT
+    * Python101, Python201
+* Pandas Cheat Sheet - https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view
+
+# Spark
+* FT
+    * Spark101, Spark201    
+
+# Git and Github 
+* Using R markdown - http://r4ds.had.co.nz/communicate-intro.html
+* Using with R - http://happygitwithr.com/rmd-test-drive.html. 
+* Math equations in R markdown - http://www.stat.cmu.edu/~cshalizi/rmarkdown/#including-code. 
+  Use online latex - http://www.codecogs.com
+* Examples of using rmarkdown - http://happygitwithr.com/rmd-test-drive.html
+# Miscellaneous
+## MOOC Course comparison    
+* https://www.class-central.com/report/best-machine-learning-courses/  
+
 # Probability, Distributions and Statistical Inference
 * Probability and basic stats. concepts with interesting graphics - http://www.mathsisfun.com/data/correlation.html
 * Introductory courses using R - 'easy'
@@ -74,24 +94,6 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Penn State Course https://onlinecourses.science.psu.edu/statprogram/programs 
    * Access as https://onlinecourses.science.psu.edu/stat<>
 
-# Python 
-* FT
-    * Python101, Python201
-* Pandas Cheat Sheet - https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view
-
-# Spark
-* FT
-    * Spark101, Spark201    
-
-# Git and Github 
-* Using R markdown - http://r4ds.had.co.nz/communicate-intro.html
-* Using with R - http://happygitwithr.com/rmd-test-drive.html. 
-* Math equations in R markdown - http://www.stat.cmu.edu/~cshalizi/rmarkdown/#including-code. 
-  Use online latex - http://www.codecogs.com
-* Examples of using rmarkdown - http://happygitwithr.com/rmd-test-drive.html
-# Miscellaneous
-## MOOC Course comparison    
-* https://www.class-central.com/report/best-machine-learning-courses/
 
 ## Kaggle 
 * https://www.kaggle.com/c/house-prices-advanced-regression-techniques - # EDA, Advanced Regression, R and Python libraries 
