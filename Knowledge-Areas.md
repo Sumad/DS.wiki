@@ -73,6 +73,10 @@
     * Hierarchical Clustering  
     * Medoid clustering
           
-5. **Deep Learning**
+5. **Text Mining**  
+6. **Deep Learning**  
+7. **Probabilistic Graphical Learning Models**  
+- Markov Chain Models  
+- Bayesian Belief Networks  
 
   
