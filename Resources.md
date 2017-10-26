@@ -65,9 +65,6 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Math equations in R markdown - http://www.stat.cmu.edu/~cshalizi/rmarkdown/#including-code. 
   Use online latex - http://www.codecogs.com
 * Examples of using rmarkdown - http://happygitwithr.com/rmd-test-drive.html
-# Miscellaneous
-## MOOC Course comparison    
-* https://www.class-central.com/report/best-machine-learning-courses/  
 
 # Probability, Distributions and Statistical Inference
 * Probability and basic stats. concepts with interesting graphics - http://www.mathsisfun.com/data/correlation.html
@@ -94,6 +91,11 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Penn State Course https://onlinecourses.science.psu.edu/statprogram/programs 
    * Access as https://onlinecourses.science.psu.edu/stat<>
 
+# Text Mining  
+# Probabilistic Graphical Learning Models
+# Miscellaneous
+## MOOC Course comparison    
+* https://www.class-central.com/report/best-machine-learning-courses/  
 
 ## Kaggle 
 * https://www.kaggle.com/c/house-prices-advanced-regression-techniques - # EDA, Advanced Regression, R and Python libraries 
