@@ -92,7 +92,18 @@ These resources should be covered in time boxed projects.We should be able to cr
    * Access as https://onlinecourses.science.psu.edu/stat<>
 
 # Text Mining  
-# Probabilistic Graphical Learning Models
+* Courses  
+* Books  
+* Articles and Blogs  
+* Web References  
+  * https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
+
+# Probabilistic Graphical Learning Models  
+* Courses  
+* Books  
+* Articles and Blogs  
+* Web References 
+
 # Miscellaneous
 ## MOOC Course comparison    
 * https://www.class-central.com/report/best-machine-learning-courses/  
