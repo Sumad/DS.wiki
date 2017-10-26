@@ -102,6 +102,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Courses  
 * Books  
 * Articles and Blogs  
+  * https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies
 * Web References 
 
 # Miscellaneous
@@ -112,4 +113,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 * https://www.kaggle.com/c/house-prices-advanced-regression-techniques - # EDA, Advanced Regression, R and Python libraries 
 
 ## All encompassing data science resources
-* Chris Albon Blog on ML, code snippets oriented to solve small pieces of problems in modeling workflow, given in R, python,  - https://chrisalbon.com/#Blog
+* Chris Albon Blog on ML, code snippets oriented to solve small pieces of problems in modeling workflow, given in R, python,  - https://chrisalbon.com/#Blog  
+
+# Interview Resources  
+* Experiences
+  * Code, System Design, ML : https://medium.com/@XiaohanZeng/i-interviewed-at-five-top-companies-in-silicon-valley-in-five-days-and-luckily-got-five-job-offers-25178cf74e0f
