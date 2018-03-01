@@ -110,11 +110,12 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Books  
 * Articles and Blogs  
   * https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies  
-  * Bayesian Reasoning and ML  
+  * Bayesian Reasoning and ML  - http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf  
 * Web References   
 
 # Deep Learning   
 * Books  
+  * Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
   * http://www.deeplearningbook.org/
 
 
