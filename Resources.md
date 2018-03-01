@@ -59,7 +59,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 # Spark
 * FT
-    * Spark101, Spark201    
+    * Spark101  - https://courses.cognitiveclass.ai/courses/course-v1:BigDataUniversity+BD0211EN+2016/info  
+    * Spark201  - https://www.coursera.org/learn/scala-spark-big-data/home/welcome    
 
 # Git and Github 
 * Using R markdown - http://r4ds.had.co.nz/communicate-intro.html
@@ -82,11 +83,12 @@ These resources should be covered in time boxed projects.We should be able to cr
 * IIM M1 and M4 with books, notes, exercises
  
 # Supervised and Unsupervised Learning
-* GLM Books
+* Books
     * Practitioner's guide to GLMs : CAS Anderson et al
     * GLMs for insurance rating : CAS Marl Goldburd, Anand Khare, Dan Tevet
-* Book - Intro. to Statistical Learning
-* Book - Kuhn_Johnson_Applied Predictive Modeling
+    * Intro. to Statistical Learning
+    * Kuhn_Johnson_Applied Predictive Modeling  
+    * Recommendation System (Collaborative filtering) - http://guidetodatamining.com/  
 * FT  
     * SL101, SL102
     * USL101, USL102, USL103
@@ -95,9 +97,10 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Blogs  
   * Key Evaluation metrics for classification and probability models : https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/  
 
-# Text Mining  
+# Natural Language Processing   
 * Courses  
 * Books  
+  * https://www.researchgate.net/publication/220691633_Natural_Language_Processing_with_Python  
 * Articles and Blogs  
 * Web References  
   * https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
@@ -106,8 +109,14 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Courses  
 * Books  
 * Articles and Blogs  
-  * https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies
-* Web References 
+  * https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies  
+  * Bayesian Reasoning and ML  
+* Web References   
+
+# Deep Learning   
+* Books  
+  * http://www.deeplearningbook.org/
+
 
 # Miscellaneous
 ## MOOC Course comparison    
