@@ -53,7 +53,9 @@ These resources should be covered in time boxed projects.We should be able to cr
 # Python 
 * FT
     * Python101, Python201
-* Pandas Cheat Sheet - https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view
+* Pandas Cheat Sheet - https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view  
+* Books  
+  * Python for Data Analysis
 
 # Spark
 * FT
