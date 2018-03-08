@@ -116,7 +116,9 @@ These resources should be covered in time boxed projects.We should be able to cr
 # Deep Learning   
 * Books  
   * Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
-  * http://www.deeplearningbook.org/
+  * http://www.deeplearningbook.org/  
+  * Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
+    * Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng
 
 
 # Miscellaneous
