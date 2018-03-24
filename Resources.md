@@ -95,7 +95,10 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Penn State Course https://onlinecourses.science.psu.edu/statprogram/programs 
    * Access as https://onlinecourses.science.psu.edu/stat<>  
 * Blogs  
-  * Key Evaluation metrics for classification and probability models : https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/  
+  * Key Evaluation metrics for classification and probability models : https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/   
+  * https://medium.com/@Laurae2  
+  * https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b  
+  * http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/ 
 
 # Natural Language Processing   
 * Courses  
@@ -114,7 +117,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Web References   
 
 # Deep Learning   
-* Books  
+* Books   
+  * Deep Learning : 
   * Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
   * http://www.deeplearningbook.org/  
   * Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
