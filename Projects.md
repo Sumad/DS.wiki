@@ -117,4 +117,9 @@ Python 101 and 201 should be completed before, special focus on functional progr
 ## Spark201
  | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---| ---|---|
- |[Coursera](https://www.coursera.org/learn/scala-spark-big-data)|1. parired RDDs and reduce operations; 2.Partitioning and shuffling, cost of moving data to cluster; 3. Spark SQL, use on Data frames|4 weeks| | 12/28/17 | |
+ |[Coursera](https://www.coursera.org/learn/scala-spark-big-data)|1. parired RDDs and reduce operations; 2.Partitioning and shuffling, cost of moving data to cluster; 3. Spark SQL, use on Data frames|4 weeks| | 12/28/17 | |. 
+
+## How to win DS competitions (Coursera). 
+|Week 1 -3/26|Week 2 -4/2|Week 3 -4/9|Week 4 -4/16|Week 5 -4/23|
+|---|---|---|---|---|
+
