@@ -83,7 +83,7 @@ Cover data read, clean, visualize part of the modeling workflow
 
 |SN | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
 |--- |---|---|---|---| ---|---|
-|1 | [11 tutorials](https://github.com/wesm/pydata-book) |11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |22| | 9/21/17 - 10/5/17 | |
+|1 | [11 tutorials](https://github.com/wesm/pydata-book) |11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |22| | 2/1/18 - 4/30/18 | |
 |2 | [Numpy1](http://cs231n.github.io/python-numpy-tutorial/)|numpy revised, topics on image processing) |3| | 10/16/17 - 10/18/17 | |
 |3 | [Numpy2](http://www.python-course.eu/numpy.php)|numpy with problems |1| | 10/19/17| |
 |4 |[Numpy3](https://www.labri.fr/perso/nrougier/teaching/numpy/numpy.html)|More practice on numpy with problems |2| | 10/21/17| |
@@ -122,5 +122,11 @@ Python 101 and 201 should be completed before, special focus on functional progr
 ## How to win DS competitions (Coursera)- https://www.coursera.org/learn/competitive-data-science/home/welcome      
 |Week 1 -3/26|Week 2 -4/2|Week 3 -4/9|Week 4 -4/16|Week 5 -4/23|    
 |---|---|---|---|---|
-| | | | | |.    
+| | | | | |.      
+
+## Deep Learning Specialization Coursera   
+### Course 1 : Neural Networks. 
+|Week 1 -3/26|Week 2 -4/2|Week 3 -4/9|Week 4 -4/16|Week 5 -4/23|    
+|---|---|---|---|---|
+| | | | | |.      
 
