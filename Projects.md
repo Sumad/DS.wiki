@@ -122,7 +122,7 @@ Python 101 and 201 should be completed before, special focus on functional progr
 ## How to win DS competitions (Coursera)- https://www.coursera.org/learn/competitive-data-science/home/welcome      
 |Week 1 -3/26|Week 2 -4/2|Week 3 -4/9|Week 4 -4/16|Week 5 -4/23|    
 |---|---|---|---|---|
-| | | | | |.      
+| 1.5| | | | |.      
 
 ## Deep Learning Specialization Coursera   
 ### Course 1 : Neural Networks. 
