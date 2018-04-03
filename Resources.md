@@ -55,7 +55,9 @@ These resources should be covered in time boxed projects.We should be able to cr
     * Python101, Python201
 * Pandas Cheat Sheet - https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view  
 * Books  
-  * Python for Data Analysis
+  * Python for Data Analysis  
+* Visualization Libraries  
+  * Facet - https://towardsdatascience.com/visualize-your-data-with-facets-d11b085409bc  
 
 # Spark
 * FT
