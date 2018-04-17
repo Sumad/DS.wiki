@@ -64,7 +64,8 @@ These resources should be covered in time boxed projects.We should be able to cr
     * Spark101  - https://courses.cognitiveclass.ai/courses/course-v1:BigDataUniversity+BD0211EN+2016/info  
     * Spark201  - https://www.coursera.org/learn/scala-spark-big-data/home/welcome    
 
-# Git and Github 
+# Latex and Rendering Mathematical equations on GitHub  
+* Latex in Jupiter notebooks - http://data-blog.udacity.com/posts/2016/10/latex-primer/ 
 * Using R markdown - http://r4ds.had.co.nz/communicate-intro.html
 * Using with R - http://happygitwithr.com/rmd-test-drive.html. 
 * Math equations in R markdown - http://www.stat.cmu.edu/~cshalizi/rmarkdown/#including-code. 
