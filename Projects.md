@@ -120,13 +120,13 @@ Python 101 and 201 should be completed before, special focus on functional progr
  |[Coursera](https://www.coursera.org/learn/scala-spark-big-data)|1. parired RDDs and reduce operations; 2.Partitioning and shuffling, cost of moving data to cluster; 3. Spark SQL, use on Data frames|4 weeks| | 12/28/17 | |. 
 
 ## How to win DS competitions (Coursera)- https://www.coursera.org/learn/competitive-data-science/home/welcome      
-|Week 1 -3/26|Week 2 -4/2|Week 3 -4/9|Week 4 -4/16|Week 5 -4/23|    
+|Week 1 -4/29|Week 2 -5/6|Week 3 -5/12|Week 4 -5/19|Week 5 -5/26|    
 |---|---|---|---|---|
 | 1.5| | | | |.      
 
 ## Deep Learning Specialization Coursera   
 ### Course 1 : Neural Networks. 
-|Week 1 -3/26|Week 2 -4/2|Week 3 -4/9|Week 4 -4/16|Week 5 -4/23|    
+|Week 1 -3/26|Week 2 -4/22|Week 3 -4/29|Week 4 -5/6|Week 5 -5/11|    
 |---|---|---|---|---|
 | | | | | |.      
 
