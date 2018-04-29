@@ -128,5 +128,5 @@ Python 101 and 201 should be completed before, special focus on functional progr
 ### Course 1 : Neural Networks. 
 |Week 1 -3/26|Week 2 -4/22|Week 3 -4/29|Week 4 -5/6|Week 5 -5/11|    
 |---|---|---|---|---|
-| | 9.5| | | |.      
+| | 10.5| | | |.      
 
