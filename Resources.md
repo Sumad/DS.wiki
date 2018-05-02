@@ -126,7 +126,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
   * http://www.deeplearningbook.org/  
   * Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
-    * Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng
+    * Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng  
+  * Fast AI - http://course.fast.ai/index.html
 
 
 # Miscellaneous
