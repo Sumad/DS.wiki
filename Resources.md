@@ -2,6 +2,43 @@
 Resources would be books, papers, courses. These resources would help in enhancing one or more of the knowledge areas.
 These resources should be covered in time boxed projects.We should be able to create a project with each resource mentioned.
 
+# Supervised and Unsupervised Learning
+* Books
+    * Practitioner's guide to GLMs : CAS Anderson et al
+    * GLMs for insurance rating : CAS Marl Goldburd, Anand Khare, Dan Tevet
+    * Intro. to Statistical Learning
+    * Kuhn_Johnson_Applied Predictive Modeling  
+    * Recommendation System (Collaborative filtering) - http://guidetodatamining.com/  
+* FT  
+    * SL101, SL102
+    * USL101, USL102, USL103
+* Penn State Course https://onlinecourses.science.psu.edu/statprogram/programs 
+   * Access as https://onlinecourses.science.psu.edu/stat<>  
+* Blogs  
+  * [ ] http://ml-cheatsheet.readthedocs.io/en/latest/index.html  
+  * [ ] [Key Evaluation metrics for classification and probability models](https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/)    
+  * [ ] [Regression splines with python](https://www.analyticsvidhya.com/blog/2018/03/introduction-regression-splines-python-codes/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
+  * [ ] https://medium.com/@Laurae2  
+  * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)   
+  * [xgboost and light gbm comparison](https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86)   
+  * [ ] [Google's ML best practices](https://developers.google.com/machine-learning/rules-of-ml/)  
+  * [ ] [ML trends 2017](https://speakerdeck.com/szilard/machine-learning-trends-in-2017-budapest-data-christmas-dec-2017)  
+  * [ ] [GBM in R ](https://speakerdeck.com/szilard/gradient-boosting-machines-gbm-in-r-r-ladies-budapest-meetup-january-2018)    
+  * [ ] [Visualize data using facets - Google Cloud based solution](https://towardsdatascience.com/visualize-your-data-with-facets-d11b085409bc)  
+  * [Machine Learning Blog](http://blog.datadive.net/)  
+    * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
+* Papers  
+  * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D) 
+    
+
+# Natural Language Processing   
+* Courses  
+* Books  
+  * https://www.researchgate.net/publication/220691633_Natural_Language_Processing_with_Python  
+* Articles and Blogs  
+* Web References  
+  * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
+
 # R
 ## R style guide - https://google.github.io/styleguide/Rguide.xml
 * FT
@@ -85,42 +122,6 @@ These resources should be covered in time boxed projects.We should be able to cr
 * FCAS Book - http://www.casact.org/pubs/monographs/papers/02-Bahnemann.pdf
 * IIM M1 and M4 with books, notes, exercises
  
-# Supervised and Unsupervised Learning
-* Books
-    * Practitioner's guide to GLMs : CAS Anderson et al
-    * GLMs for insurance rating : CAS Marl Goldburd, Anand Khare, Dan Tevet
-    * Intro. to Statistical Learning
-    * Kuhn_Johnson_Applied Predictive Modeling  
-    * Recommendation System (Collaborative filtering) - http://guidetodatamining.com/  
-* FT  
-    * SL101, SL102
-    * USL101, USL102, USL103
-* Penn State Course https://onlinecourses.science.psu.edu/statprogram/programs 
-   * Access as https://onlinecourses.science.psu.edu/stat<>  
-* Blogs  
-  * [ ] http://ml-cheatsheet.readthedocs.io/en/latest/index.html  
-  * [ ] [Key Evaluation metrics for classification and probability models](https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/)    
-  * [ ] [Regression splines with python](https://www.analyticsvidhya.com/blog/2018/03/introduction-regression-splines-python-codes/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
-  * [ ] https://medium.com/@Laurae2  
-  * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)   
-  * [xgboost and light gbm comparison](https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86)   
-  * [ ] [Google's ML best practices](https://developers.google.com/machine-learning/rules-of-ml/)  
-  * [ ] [ML trends 2017](https://speakerdeck.com/szilard/machine-learning-trends-in-2017-budapest-data-christmas-dec-2017)  
-  * [ ] [GBM in R ](https://speakerdeck.com/szilard/gradient-boosting-machines-gbm-in-r-r-ladies-budapest-meetup-january-2018)    
-  * [ ] [Visualize data using facets - Google Cloud based solution](https://towardsdatascience.com/visualize-your-data-with-facets-d11b085409bc)  
-  * [Machine Learning Blog](http://blog.datadive.net/)  
-    * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
-* Papers  
-  * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D) 
-    
-
-# Natural Language Processing   
-* Courses  
-* Books  
-  * https://www.researchgate.net/publication/220691633_Natural_Language_Processing_with_Python  
-* Articles and Blogs  
-* Web References  
-  * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
 
 # Probabilistic Graphical Learning Models  
 * Courses  
