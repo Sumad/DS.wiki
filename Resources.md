@@ -150,7 +150,8 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Deep Learning Infra based on docker](https://becominghuman.ai/how-to-build-a-deep-learning-server-based-on-docker-bea70b8bd2c7)    
     * [ ] [Visual Recognition and NLP ](https://medium.com/mlreview/multi-modal-methods-part-one-49361832bc7e)
   * AV  
-    * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)   
+    * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
+    * [ ] [Unsupervised Learning using Deep Learning](https://www.analyticsvidhya.com/blog/2018/05/essentials-of-deep-learning-trudging-into-unsupervised-deep-learning/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
   * [ ] [Building Deep Learning Infrastructure] (https://blog.openai.com/infrastructure-for-deep-learning/)    
   
 * Deep Learning Datasets
