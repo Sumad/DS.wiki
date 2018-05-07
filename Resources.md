@@ -99,10 +99,11 @@ These resources should be covered in time boxed projects.We should be able to cr
    * Access as https://onlinecourses.science.psu.edu/stat<>  
 * Blogs  
   * [ ] http://ml-cheatsheet.readthedocs.io/en/latest/index.html  
-  * [ ] Key Evaluation metrics for classification and probability models : https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/   
+  * [ ] [Key Evaluation metrics for classification and probability models](https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/)   
   * [ ] https://medium.com/@Laurae2  
-  * [ ] https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b  
-  * [ ] http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/ 
+  * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)  
+  * [Machine Learning Blog](http://blog.datadive.net/)  
+  * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/) 
 
 # Natural Language Processing   
 * Courses  
@@ -132,6 +133,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Medium  
     * [ ] [Image Classification with tensorflow -begineer](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4)  
     * [ ] - 
+* Deep Learning Datasets
+  * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
 
 
 # Miscellaneous
@@ -149,4 +152,3 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Code, System Design, ML : https://medium.com/@XiaohanZeng/i-interviewed-at-five-top-companies-in-silicon-valley-in-five-days-and-luckily-got-five-job-offers-25178cf74e0f  
 
 # Public Datasets  
-* https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29
