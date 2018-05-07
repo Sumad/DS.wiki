@@ -99,11 +99,16 @@ These resources should be covered in time boxed projects.We should be able to cr
    * Access as https://onlinecourses.science.psu.edu/stat<>  
 * Blogs  
   * [ ] http://ml-cheatsheet.readthedocs.io/en/latest/index.html  
-  * [ ] [Key Evaluation metrics for classification and probability models](https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/)   
+  * [ ] [Key Evaluation metrics for classification and probability models](https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/)    
+  * [ ] [Regression splines with python](https://www.analyticsvidhya.com/blog/2018/03/introduction-regression-splines-python-codes/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
   * [ ] https://medium.com/@Laurae2  
-  * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)  
+  * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)   
+  * [xgboost and light gbm comparison](https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86)   
+  * [ ] [Google's ML best practices](https://developers.google.com/machine-learning/rules-of-ml/)
   * [Machine Learning Blog](http://blog.datadive.net/)  
-    * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/) 
+    * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)   
+* Papers  
+  * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D) 
     
 
 # Natural Language Processing   
@@ -134,9 +139,10 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] Fast AI - http://course.fast.ai/index.html   
 * Blogs  
   * Medium  
-    * [ ] [Image Classification with tensorflow -begineer](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4)  
+    * [ ] [Image Classification with tensorflow -beginner](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4)   
+    * [ ] [Image classification using CNN](https://becominghuman.ai/building-an-image-classifier-using-deep-learning-in-python-totally-from-a-beginners-perspective-be8dbaf22dd8)  
     * [ ] [Image processing use cases](https://www.crowdflower.com/whirlwind-tour-image-processing-use-cases/)  
-    * [ ] [Augmentation for Image Processing](https://towardsdatascience.com/augmentation-for-image-classification-24ffcbc38833)   
+    * [ ] [Augmentation for Image Processing](https://towardsdatascience.com/augmentation-for-image-classification-24ffcbc38833)     
     * [ ] [Kaggle review - Time series modeling with Deep learning](https://medium.com/@ceshine/review-kaggle-corporaci%C3%B3n-favorita-grocery-sales-forecasting-part-ii-680cca7f9bc5)  
 * Deep Learning Datasets
   * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
