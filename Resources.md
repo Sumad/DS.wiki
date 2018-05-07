@@ -98,11 +98,11 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Penn State Course https://onlinecourses.science.psu.edu/statprogram/programs 
    * Access as https://onlinecourses.science.psu.edu/stat<>  
 * Blogs  
-  * http://ml-cheatsheet.readthedocs.io/en/latest/index.html  
-  * Key Evaluation metrics for classification and probability models : https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/   
-  * https://medium.com/@Laurae2  
-  * https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b  
-  * http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/ 
+  * [ ] http://ml-cheatsheet.readthedocs.io/en/latest/index.html  
+  * [ ] Key Evaluation metrics for classification and probability models : https://www.analyticsvidhya.com/blog/2016/02/7-important-model-evaluation-error-metrics/   
+  * [ ] https://medium.com/@Laurae2  
+  * [ ] https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b  
+  * [ ] http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/ 
 
 # Natural Language Processing   
 * Courses  
@@ -110,28 +110,28 @@ These resources should be covered in time boxed projects.We should be able to cr
   * https://www.researchgate.net/publication/220691633_Natural_Language_Processing_with_Python  
 * Articles and Blogs  
 * Web References  
-  * https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
+  * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
 
 # Probabilistic Graphical Learning Models  
 * Courses  
 * Books  
 * Articles and Blogs  
-  * https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies  
-  * Bayesian Reasoning and ML  - http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf  
+  * [ ] https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies  
+  * [ ] Bayesian Reasoning and ML  - http://web4.cs.ucl.ac.uk/staff/D.Barber/textbook/091117.pdf  
 * Web References   
 
 # Deep Learning   
 * Books   
   * Deep Learning : 
-  * Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
-  * http://www.deeplearningbook.org/  
-  * Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
-    * Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng  
-  * Fast AI - http://course.fast.ai/index.html  
+  * [ ] Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
+  * [ ] http://www.deeplearningbook.org/  
+  * [ ] Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
+    * [ ] Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng  
+  * [ ] Fast AI - http://course.fast.ai/index.html  
 * Blogs  
   * Medium  
-    * [] - Image Classification : https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4  
-    * [] - 
+    * [ ] - Image Classification : https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4  
+    * [ ] - 
 
 
 # Miscellaneous
