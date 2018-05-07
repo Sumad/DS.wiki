@@ -130,7 +130,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] Fast AI - http://course.fast.ai/index.html  
 * Blogs  
   * Medium  
-    * [ ] - Image Classification : https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4  
+    * [ ] [Image Classification with tensorflow -begineer](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4)  
     * [ ] - 
 
 
