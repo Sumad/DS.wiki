@@ -104,9 +104,11 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] https://medium.com/@Laurae2  
   * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)   
   * [xgboost and light gbm comparison](https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86)   
-  * [ ] [Google's ML best practices](https://developers.google.com/machine-learning/rules-of-ml/)
+  * [ ] [Google's ML best practices](https://developers.google.com/machine-learning/rules-of-ml/)  
+  * [ ] [ML trends 2017](https://speakerdeck.com/szilard/machine-learning-trends-in-2017-budapest-data-christmas-dec-2017)  
+  * [ ] [GBM in R ](https://speakerdeck.com/szilard/gradient-boosting-machines-gbm-in-r-r-ladies-budapest-meetup-january-2018)  
   * [Machine Learning Blog](http://blog.datadive.net/)  
-    * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)   
+    * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
 * Papers  
   * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D) 
     
@@ -143,7 +145,9 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Image classification using CNN](https://becominghuman.ai/building-an-image-classifier-using-deep-learning-in-python-totally-from-a-beginners-perspective-be8dbaf22dd8)  
     * [ ] [Image processing use cases](https://www.crowdflower.com/whirlwind-tour-image-processing-use-cases/)  
     * [ ] [Augmentation for Image Processing](https://towardsdatascience.com/augmentation-for-image-classification-24ffcbc38833)     
-    * [ ] [Kaggle review - Time series modeling with Deep learning](https://medium.com/@ceshine/review-kaggle-corporaci%C3%B3n-favorita-grocery-sales-forecasting-part-ii-680cca7f9bc5)  
+    * [ ] [Kaggle review - Time series modeling with Deep learning](https://medium.com/@ceshine/review-kaggle-corporaci%C3%B3n-favorita-grocery-sales-forecasting-part-ii-680cca7f9bc5)    
+  * AV  
+    * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
 * Deep Learning Datasets
   * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
 
