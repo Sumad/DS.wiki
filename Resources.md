@@ -106,7 +106,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [xgboost and light gbm comparison](https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86)   
   * [ ] [Google's ML best practices](https://developers.google.com/machine-learning/rules-of-ml/)  
   * [ ] [ML trends 2017](https://speakerdeck.com/szilard/machine-learning-trends-in-2017-budapest-data-christmas-dec-2017)  
-  * [ ] [GBM in R ](https://speakerdeck.com/szilard/gradient-boosting-machines-gbm-in-r-r-ladies-budapest-meetup-january-2018)  
+  * [ ] [GBM in R ](https://speakerdeck.com/szilard/gradient-boosting-machines-gbm-in-r-r-ladies-budapest-meetup-january-2018)    
+  * [ ] [Visualize data using facets - Google Cloud based solution](https://towardsdatascience.com/visualize-your-data-with-facets-d11b085409bc)  
   * [Machine Learning Blog](http://blog.datadive.net/)  
     * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
 * Papers  
@@ -139,17 +140,24 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
     * [ ] Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng  
   * [ ] Fast AI - http://course.fast.ai/index.html   
-* Blogs  
+* Blogs   
   * Medium  
     * [ ] [Image Classification with tensorflow -beginner](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4)   
     * [ ] [Image classification using CNN](https://becominghuman.ai/building-an-image-classifier-using-deep-learning-in-python-totally-from-a-beginners-perspective-be8dbaf22dd8)  
     * [ ] [Image processing use cases](https://www.crowdflower.com/whirlwind-tour-image-processing-use-cases/)  
     * [ ] [Augmentation for Image Processing](https://towardsdatascience.com/augmentation-for-image-classification-24ffcbc38833)     
-    * [ ] [Kaggle review - Time series modeling with Deep learning](https://medium.com/@ceshine/review-kaggle-corporaci%C3%B3n-favorita-grocery-sales-forecasting-part-ii-680cca7f9bc5)    
+    * [ ] [Kaggle review - Time series modeling with Deep learning](https://medium.com/@ceshine/review-kaggle-corporaci%C3%B3n-favorita-grocery-sales-forecasting-part-ii-680cca7f9bc5)   
+    * [ ] [Deep Learning Infra based on docker](https://becominghuman.ai/how-to-build-a-deep-learning-server-based-on-docker-bea70b8bd2c7)    
+    * [ ] [Visual Recognition and NLP ](https://medium.com/mlreview/multi-modal-methods-part-one-49361832bc7e)
   * AV  
-    * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
+    * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)   
+  * [ ] [Building Deep Learning Infrastructure] (https://blog.openai.com/infrastructure-for-deep-learning/)    
+  
 * Deep Learning Datasets
-  * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
+  * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
+* Papers  
+  * [ ] [Best practices and Deep learning applications with link to papers in Appendix](https://arxiv.org/ftp/arxiv/papers/1704/1704.01568.pdf)  
+  * [ ] [McKinsey paper on applications of deep learning] (https://www.mckinsey.com/global-themes/artificial-intelligence/notes-from-the-ai-frontier-applications-and-value-of-deep-learning?cid=other-eml-alt-mgi-mgi-oth-1804&hlkid=32b48757dfe44926a4e5437094fbb6f1&hctky=2387838&hdpid=e82a3072-74cf-43e1-9db5-56cd6a71dbe1)
 
 
 # Miscellaneous
