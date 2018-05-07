@@ -103,7 +103,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] https://medium.com/@Laurae2  
   * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)  
   * [Machine Learning Blog](http://blog.datadive.net/)  
-  * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/) 
+    * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/) 
+    
 
 # Natural Language Processing   
 * Courses  
@@ -126,13 +127,17 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Deep Learning : 
   * [ ] Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
   * [ ] http://www.deeplearningbook.org/  
+  * [ ] http://neuralnetworksanddeeplearning.com/  
+* Trainings  
   * [ ] Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
     * [ ] Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng  
-  * [ ] Fast AI - http://course.fast.ai/index.html  
+  * [ ] Fast AI - http://course.fast.ai/index.html   
 * Blogs  
   * Medium  
     * [ ] [Image Classification with tensorflow -begineer](https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4)  
-    * [ ] - 
+    * [ ] [Image processing use cases](https://www.crowdflower.com/whirlwind-tour-image-processing-use-cases/)  
+    * [ ] [Augmentation for Image Processing](https://towardsdatascience.com/augmentation-for-image-classification-24ffcbc38833)   
+    * [ ] [Kaggle review - Time series modeling with Deep learning](https://medium.com/@ceshine/review-kaggle-corporaci%C3%B3n-favorita-grocery-sales-forecasting-part-ii-680cca7f9bc5)  
 * Deep Learning Datasets
   * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
 
