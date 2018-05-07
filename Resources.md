@@ -127,7 +127,11 @@ These resources should be covered in time boxed projects.We should be able to cr
   * http://www.deeplearningbook.org/  
   * Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
     * Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng  
-  * Fast AI - http://course.fast.ai/index.html
+  * Fast AI - http://course.fast.ai/index.html  
+* Blogs  
+  * Medium  
+    * [] - Image Classification : https://medium.com/@tifa2up/image-classification-using-deep-neural-networks-a-beginner-friendly-approach-using-tensorflow-94b0a090ccd4  
+    * [] - 
 
 
 # Miscellaneous
