@@ -27,6 +27,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [Visualize data using facets - Google Cloud based solution](https://towardsdatascience.com/visualize-your-data-with-facets-d11b085409bc)  
   * [Machine Learning Blog](http://blog.datadive.net/)  
     * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
+  * AV. 
+    * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/) 
 * Papers  
   * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D) 
 
