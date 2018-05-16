@@ -3,7 +3,19 @@ Well defined scope of work, completed with minimum inter dependencies with other
 Note:
 * on thinking about some projects as programs. Covering a book could be thought as a program, as it will take longer than covering a course, one could expect more depth and coverage of problems. So, recommendation is to treat a chapter as a project.
 * Directory structure could be created for a program in 'master', the directory is updated with the contents of the project.
----
+---  
+
+## How to win DS competitions (Coursera)- https://www.coursera.org/learn/competitive-data-science/home/welcome      
+|Week 1 -4/29|Week 2 -5/6|Week 3 -5/12|Week 4 -5/19|Week 5 -5/26|    
+|---|---|---|---|---|
+| 1.5| | | | |.      
+
+## Deep Learning Specialization Coursera   
+### Course 1 : Neural Networks. 
+|Week 1 -3/26|Week 2 -4/22|Week 3 -4/29|Week 4 -5/6|Week 5 -5/11|    
+|---|---|---|---|---|
+| | 10.5| 2.5 | | |.  
+
 ## SL101 & R101 & R201  
 
 ## SL101
@@ -119,14 +131,4 @@ Python 101 and 201 should be completed before, special focus on functional progr
  |---|---|---|---| ---|---|
  |[Coursera](https://www.coursera.org/learn/scala-spark-big-data)|1. parired RDDs and reduce operations; 2.Partitioning and shuffling, cost of moving data to cluster; 3. Spark SQL, use on Data frames|4 weeks| | 12/28/17 | |. 
 
-## How to win DS competitions (Coursera)- https://www.coursera.org/learn/competitive-data-science/home/welcome      
-|Week 1 -4/29|Week 2 -5/6|Week 3 -5/12|Week 4 -5/19|Week 5 -5/26|    
-|---|---|---|---|---|
-| 1.5| | | | |.      
-
-## Deep Learning Specialization Coursera   
-### Course 1 : Neural Networks. 
-|Week 1 -3/26|Week 2 -4/22|Week 3 -4/29|Week 4 -5/6|Week 5 -5/11|    
-|---|---|---|---|---|
-| | 10.5| 2.5 | | |.      
-
+    
