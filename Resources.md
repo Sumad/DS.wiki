@@ -133,6 +133,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Pandas Cheat Sheet - https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view  
 * Books  
   * Python for Data Analysis  
+* [ ][Protecting Source Code (https://wiki.python.org/moin/Asking%20for%20Help/How%20do%20you%20protect%20Python%20source%20code%3F)
 
 # Spark
 * FT
