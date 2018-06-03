@@ -6,15 +6,15 @@ Note:
 ---  
 
 ## How to win DS competitions (Coursera)- https://www.coursera.org/learn/competitive-data-science/home/welcome      
-|Week 1 -4/29|Week 2 -5/6|Week 3 -5/12|Week 4 -5/19|Week 5 -5/26|    
+|Week 1 -6/11|Week 2 -6/18|Week 3 -6/25|Week 4 -7/2|Week 5 -7/12|    
 |---|---|---|---|---|
 | 1.5| | | | |.      
 
 ## Deep Learning Specialization Coursera   
 ### Course 1 : Neural Networks. 
-|Week 1 -3/26|Week 2 -4/22|Week 3 -4/29|Week 4 -5/6|Week 5 -5/11|    
+|Week 1 -3/26|Week 2 -4/22|Week 3 -6/10|Week 4 -6/17|    
 |---|---|---|---|---|
-| | 10.5| 2.5 | | |.  
+| | 10.5| 2.5 |1 | |.  
 
 ## Python101 & ISL & Kuhn
 # Python101
@@ -22,7 +22,7 @@ Mostly Covers getting familiar with the syntax
 
  |SN| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---|---| ---|---|
- |1|Python Syntax + reading| |1| | 9/5/17 | |
+ |1|[ ] Python Syntax + reading| |1| | 9/5/17 | |
 |2|Strings and Console Output| |1| | 9/6/17 | |
 |3|Conditionals and Control Flow| |1| | 9/7/17 | |
 |4|Functions| |2| | 9/9/17 | |
