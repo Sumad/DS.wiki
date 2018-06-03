@@ -22,9 +22,9 @@ Mostly Covers getting familiar with the syntax
 
  |SN| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---|---| ---|---|
- |1|[ ] Python Syntax + reading| |1| | 9/5/17 | |
-|2|Strings and Console Output| |1| | 9/6/17 | |
-|3|Conditionals and Control Flow| |1| | 9/7/17 | |
+ |1|[x] Python Syntax + reading| |1| | 9/5/17 | |
+|2|[x] Strings and Console Output| |1| | 9/6/17 | |
+|3|[x] Conditionals and Control Flow| |1| | 9/7/17 | |
 |4|Functions| |2| | 9/9/17 | |
 |5|Lists & Dictionaries| |1| | 9/10/17 | |
 |6|Lists and Functions| |2| | 9/12/17 | |
