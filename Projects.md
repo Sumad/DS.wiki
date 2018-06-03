@@ -13,25 +13,25 @@ Note:
 ## Deep Learning Specialization Coursera   
 ### Course 1 : Neural Networks. 
 |Week 1 -3/26|Week 2 -4/22|Week 3 -6/10|Week 4 -6/17|    
-|---|---|---|---|---|
-| | 10.5| 2.5 |1 | |.  
+|---|---|---|---|
+| | 10.5| 2.5 |1 |   
 
 ## Python101 & ISL & Kuhn
-# Python101
+# Python101 - COMPLETED FEB 18
 Mostly Covers getting familiar with the syntax   
 
  |SN| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
  |---|---|---|---|---| ---|---|
- |1|[x] Python Syntax + reading| |1| | 9/5/17 | |
-|2|[x] Strings and Console Output| |1| | 9/6/17 | |
-|3|[x] Conditionals and Control Flow| |1| | 9/7/17 | |
-|4|Functions| |2| | 9/9/17 | |
-|5|Lists & Dictionaries| |1| | 9/10/17 | |
-|6|Lists and Functions| |2| | 9/12/17 | |
-|7|Loops| |2| | 9/14/17 | |
-|8|Advanced Topics in Python| |2| | 9/16/17 | |
-|9|Introduction to Classes| |2| | 9/18/17 | |
-|10|File Input and Output| |2| | 9/20/17 | |
+ |1|Python Syntax + reading| |1| | 9/5/17 | 2/18|
+|2|Strings and Console Output| |1| | 9/6/17 | 2/18|
+|3|Conditionals and Control Flow| |1| | 9/7/17 | 2/18|
+|4|Functions| |2| | 9/9/17 | 2/18|
+|5|Lists & Dictionaries| |1| | 9/10/17 | 2/18|
+|6|Lists and Functions| |2| | 9/12/17 |2/18 |
+|7|Loops| |2| | 9/14/17 | 2/18|
+|8|Advanced Topics in Python| |2| | 9/16/17 | 2/18|
+|9|Introduction to Classes| |2| | 9/18/17 | 2/18|
+|10|File Input and Output| |2| | 9/20/17 | 2/18|
 
 ## Python201  
 Cover data read, clean, visualize part of the modeling workflow  
