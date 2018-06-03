@@ -16,63 +16,6 @@ Note:
 |---|---|---|---|---|
 | | 10.5| 2.5 | | |.  
 
-## SL101 & R101 & R201  
-
-## SL101
-### Add'l resources 
-
- | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
- |---|---|---|---| ---|---|
- |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 +1 + 1 | 8/21/17 | 8/26/17|
- | Descriptive Stats | | 2| 0.25 |8/22/17 | 8/26/17|
-|  Probability Distributions |Discreet - Binomial; Poisson, Continuous - Normal,ChiSquare,F,T;CLT | 5| 0.5+10|8/25/17 |9/10/17 |
-|  Hypothesis Testing |Formulation, statistics used,p values and errors | 3|10 |8/27/17 |9/30/2017 |
-| Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||8/28/17|10/18/17|
-
-## R101
-### Add'l Resources 
-- R in Action
-
-| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
- |---|---|---|---| ---|---|
- |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| 0.5| 8/22/17 | |
-|Control Structures|Loops, Apply functions |3| | 8/23/17 | |
-|User defined functions| |3| 0.5 | 8/25/17 | |
-|Visualization|Bar charts, scatter plots, line charts, box plots |3| | 8/27/17 | |
-
-## R201
-### Add'l Resources 
-- R in Action
-
-| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
- |---|---|---|---| ---|---|
- |dplyr|dplyr 1,2,3 |3| | 8/29/17 | |
-|tidyr|tidyr 1,2,3 |4| | 9/2/17 | |
-|data.table|data.table 1,2,3,4 |4| | 9/6/17 | |
-|ggplot|ggplot2 1,2,3 |3| | 9/9/17 | |
-|take test; Critique|Good ; Areas for more breadth (more packages) and depth (examples with more complex scenarios), identify resources |2| | 9/11/17 | |
----
-## SL201 & R301  
-
-# SL201    
-Add'l Resources : IIM M3 slides
-
- | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
- |---|---|---|---| ---|---|
- |LR| |8| | 10/20/17 | |
- |Logistic Regression|Basics, Interpretation,Testing Model |3| | 9/3/17 | |
-| Take test, Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||9/4/17||
-
-## R301
-| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
- |---|---|---|---| ---|---|
- |M6 Time Series Notes|dplyr 1,2,3 |3| | 8/29/17 | |
-|OT Book|dplyr 1,2,3 |3| | 8/29/17 | |
-|Walmart Case|dplyr 1,2,3 |3| | 8/29/17 | |
-|Intracart Case|dplyr 1,2,3 |3| | 8/29/17 | |
-|Zillow|dplyr 1,2,3 |3| | 8/29/17 | |
- ---
-
 ## Python101 & ISL & Kuhn
 # Python101
 Mostly Covers getting familiar with the syntax   
@@ -132,3 +75,62 @@ Python 101 and 201 should be completed before, special focus on functional progr
  |[Coursera](https://www.coursera.org/learn/scala-spark-big-data)|1. parired RDDs and reduce operations; 2.Partitioning and shuffling, cost of moving data to cluster; 3. Spark SQL, use on Data frames|4 weeks| | 12/28/17 | |. 
 
     
+
+
+## SL101 & R101 & R201  
+
+## SL101
+### Add'l resources 
+
+ | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|
+ |Probability|Basic Probability, Baye's theorem |2| 2 + 1.5 +1 + 1 | 8/21/17 | 8/26/17|
+ | Descriptive Stats | | 2| 0.25 |8/22/17 | 8/26/17|
+|  Probability Distributions |Discreet - Binomial; Poisson, Continuous - Normal,ChiSquare,F,T;CLT | 5| 0.5+10|8/25/17 |9/10/17 |
+|  Hypothesis Testing |Formulation, statistics used,p values and errors | 3|10 |8/27/17 |9/30/2017 |
+| Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||8/28/17|10/18/17|
+
+## R101
+### Add'l Resources 
+- R in Action
+
+| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|
+ |Introduction to R|R Interpreter, basic operations, data structures, loading and saving data, advanced operations on data |4| 0.5| 8/22/17 | |
+|Control Structures|Loops, Apply functions |3| | 8/23/17 | |
+|User defined functions| |3| 0.5 | 8/25/17 | |
+|Visualization|Bar charts, scatter plots, line charts, box plots |3| | 8/27/17 | |
+
+## R201
+### Add'l Resources 
+- R in Action
+
+| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|
+ |dplyr|dplyr 1,2,3 |3| | 8/29/17 | |
+|tidyr|tidyr 1,2,3 |4| | 9/2/17 | |
+|data.table|data.table 1,2,3,4 |4| | 9/6/17 | |
+|ggplot|ggplot2 1,2,3 |3| | 9/9/17 | |
+|take test; Critique|Good ; Areas for more breadth (more packages) and depth (examples with more complex scenarios), identify resources |2| | 9/11/17 | |
+---
+## SL201 & R301  
+
+# SL201    
+Add'l Resources : IIM M3 slides
+
+ | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|
+ |LR| |8| | 10/20/17 | |
+ |Logistic Regression|Basics, Interpretation,Testing Model |3| | 9/3/17 | |
+| Take test, Critique | What was good, Next course to supplement the knowledge area identifying - add'l width, add'l depth |||9/4/17||
+
+## R301
+| Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
+ |---|---|---|---| ---|---|
+ |M6 Time Series Notes|dplyr 1,2,3 |3| | 8/29/17 | |
+|OT Book|dplyr 1,2,3 |3| | 8/29/17 | |
+|Walmart Case|dplyr 1,2,3 |3| | 8/29/17 | |
+|Intracart Case|dplyr 1,2,3 |3| | 8/29/17 | |
+|Zillow|dplyr 1,2,3 |3| | 8/29/17 | |
+ ---
+
