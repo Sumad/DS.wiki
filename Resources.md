@@ -8,6 +8,7 @@ These resources should be covered in time boxed projects.We should be able to cr
     * GLMs for insurance rating : CAS Marl Goldburd, Anand Khare, Dan Tevet
     * Intro. to Statistical Learning
     * Kuhn_Johnson_Applied Predictive Modeling  
+    * Feature Engineering - http://www.feat.engineering/
     * Recommendation System (Collaborative filtering) - http://guidetodatamining.com/  
 * FT  
     * SL101, SL102
