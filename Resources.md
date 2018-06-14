@@ -52,7 +52,8 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Kaggle review - Time series modeling with Deep learning](https://medium.com/@ceshine/review-kaggle-corporaci%C3%B3n-favorita-grocery-sales-forecasting-part-ii-680cca7f9bc5)    
     * [ ] [Semantic Segmentation using Deep learning](https://medium.com/nanonets/how-to-do-image-segmentation-using-deep-learning-c673cc5862ef)
     * [ ] [Deep Learning Infra based on docker](https://becominghuman.ai/how-to-build-a-deep-learning-server-based-on-docker-bea70b8bd2c7)    
-    * [ ] [Visual Recognition and NLP ](https://medium.com/mlreview/multi-modal-methods-part-one-49361832bc7e)
+    * [ ] [Visual Recognition and NLP ](https://medium.com/mlreview/multi-modal-methods-part-one-49361832bc7e) 
+    * [ ] [Key Lessons from ANG's Deep Learning Specialization](https://towardsdatascience.com/deep-learning-specialization-by-andrew-ng-21-lessons-learned-15ffaaef627c)
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * [ ] [Unsupervised Learning using Deep Learning](https://www.analyticsvidhya.com/blog/2018/05/essentials-of-deep-learning-trudging-into-unsupervised-deep-learning/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
