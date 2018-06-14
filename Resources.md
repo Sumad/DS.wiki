@@ -69,7 +69,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
 * Papers  
   * [ ] [Best practices and Deep learning applications with link to papers in Appendix](https://arxiv.org/ftp/arxiv/papers/1704/1704.01568.pdf)  
-  * [X] [McKinsey paper on applications of deep learning](https://www.mckinsey.com/featured-insights/artificial-intelligence/notes-from-the-ai-frontier-applications-and-value-of-deep-learning)
+  * [X] [McKinsey paper on applications of deep learning](https://www.mckinsey.com/featured-insights/artificial-intelligence/notes-from-the-ai-frontier-applications-and-value-of-deep-learning) 
+  * [X] [Executives guide to AI](https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/an-executives-guide-to-ai)
 
     
 # Natural Language Processing   
