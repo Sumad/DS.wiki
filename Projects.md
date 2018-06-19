@@ -14,7 +14,7 @@ Note:
 ### Course 1 : Neural Networks. 
 |Week 1 -3/26|Week 2 -4/22|Week 3 -6/10|Week 4 -6/17|    
 |---|---|---|---|
-| | 10.5| 3.5 | 3 +|   
+| | 10.5| 6.5 | |   
 
 ## Python101 & ISL & Kuhn
 # Python101 - COMPLETED FEB 18
