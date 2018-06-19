@@ -14,7 +14,7 @@ Note:
 ### Course 1 : Neural Networks. 
 |Week 1 -3/26|Week 2 -4/22|Week 3 -6/10|Week 4 -6/17|    
 |---|---|---|---|
-| | 10.5| 3.5 | |   
+| | 10.5| 3.5 | 3 +|   
 
 ## Python101 & ISL & Kuhn
 # Python101 - COMPLETED FEB 18
@@ -38,7 +38,7 @@ Cover data read, clean, visualize part of the modeling workflow
 
 |SN | Topic | Breakdown | Estimated Hours |Actual Hours |  Planned Finish | Actual Finish |
 |--- |---|---|---|---| ---|---|
-|1 | [11 tutorials](https://github.com/wesm/pydata-book) |11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |17 pending|2 + 2 | 4/23/18 - 6/17/18 | |
+|1 | [11 tutorials](https://github.com/wesm/pydata-book) |11 chapters : numpy,pandas basics,data loading, wrangling, plotting,time series,advanced numpy |17 pending|2 + 2 + 2| 4/23/18 - 6/17/18 | |
 |2 | [Numpy1](http://cs231n.github.io/python-numpy-tutorial/)|numpy revised, topics on image processing) |3| | 10/16/17 - 10/18/17 | |
 |3 | [Numpy2](http://www.python-course.eu/numpy.php)|numpy with problems |1| | 10/19/17| |
 |4 |[Numpy3](https://www.labri.fr/perso/nrougier/teaching/numpy/numpy.html)|More practice on numpy with problems |2| | 10/21/17| |
