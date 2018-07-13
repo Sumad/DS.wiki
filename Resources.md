@@ -57,7 +57,9 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Deep Learning Infra based on docker](https://becominghuman.ai/how-to-build-a-deep-learning-server-based-on-docker-bea70b8bd2c7)    
     * [ ] [Visual Recognition and NLP ](https://medium.com/mlreview/multi-modal-methods-part-one-49361832bc7e) 
     * [ ] [Key Lessons from ANG's Deep Learning Specialization](https://towardsdatascience.com/deep-learning-specialization-by-andrew-ng-21-lessons-learned-15ffaaef627c)  
-    * [ ] [Practical advice on building Deep NWs](https://pcc.cs.byu.edu/2017/10/02/practical-advice-for-building-deep-neural-networks/)
+    * [ ] [Practical advice on building Deep NWs](https://pcc.cs.byu.edu/2017/10/02/practical-advice-for-building-deep-neural-networks/) 
+    * [ ] [Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/). 
+    * [ ] [Information Theory in Deep Learning](https://towardsdatascience.com/must-know-information-theory-concepts-in-deep-learning-ai-e54a5da9769d)
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * [ ] [Unsupervised Learning using Deep Learning](https://www.analyticsvidhya.com/blog/2018/05/essentials-of-deep-learning-trudging-into-unsupervised-deep-learning/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
