@@ -59,14 +59,15 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Key Lessons from ANG's Deep Learning Specialization](https://towardsdatascience.com/deep-learning-specialization-by-andrew-ng-21-lessons-learned-15ffaaef627c)  
     * [ ] [Practical advice on building Deep NWs](https://pcc.cs.byu.edu/2017/10/02/practical-advice-for-building-deep-neural-networks/) 
     * [ ] [Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/). 
-    * [ ] [Information Theory in Deep Learning](https://towardsdatascience.com/must-know-information-theory-concepts-in-deep-learning-ai-e54a5da9769d)
+   
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * [ ] [Unsupervised Learning using Deep Learning](https://www.analyticsvidhya.com/blog/2018/05/essentials-of-deep-learning-trudging-into-unsupervised-deep-learning/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * [ ] [Hierarchichal Temporal Modeling](https://www.analyticsvidhya.com/blog/2018/05/alternative-deep-learning-hierarchical-temporal-memory-htm-unsupervised-learning/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)   
     * [ ] [Transfer Learning- Uses in Deep Learning, and get a headstart](https://www.analyticsvidhya.com/blog/2017/06/transfer-learning-the-art-of-fine-tuning-a-pre-trained-model)  
     * [ ] [Transfer learning in Kaggle - Image classification](https://blogs.technet.microsoft.com/machinelearning/2018/02/22/22-minutes-to-2nd-place-in-a-kaggle-competition-with-deep-learning-azure/)  
-    * [ ] [APIs and 5 APIs to know in data science ](https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-apis-application-programming-interfaces-5-apis-a-data-scientist-must-know/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+(Analytics+Vidhya))
+    * [ ] [APIs and 5 APIs to know in data science ](https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-apis-application-programming-interfaces-5-apis-a-data-scientist-must-know/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+(Analytics+Vidhya)). 
+    * [ ] [Information Theory in Deep Learning](https://towardsdatascience.com/must-know-information-theory-concepts-in-deep-learning-ai-e54a5da9769d) 
   * Wild ML. 
     * [ ] [Building a NN from scratch](http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/) 
   * Stackoverflow. 
@@ -87,6 +88,10 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Articles and Blogs  
 * Web References  
   * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
+
+# Visualization  
+* [ ][Dash-Interactive Web App.](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503) 
+
 
 # R
 ## R style guide - https://google.github.io/styleguide/Rguide.xml
