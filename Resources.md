@@ -26,8 +26,10 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [ML trends 2017](https://speakerdeck.com/szilard/machine-learning-trends-in-2017-budapest-data-christmas-dec-2017)  
   * [ ] [GBM in R ](https://speakerdeck.com/szilard/gradient-boosting-machines-gbm-in-r-r-ladies-budapest-meetup-january-2018)    
   * [ ] [Visualize data using facets - Google Cloud based solution](https://towardsdatascience.com/visualize-your-data-with-facets-d11b085409bc)  
+  * [ ] [Claims Anomaly detection using Isolation Forest](https://github.com/FactspanDataScience/AnomalyDetection)
   * [Machine Learning Blog](http://blog.datadive.net/)  
     * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
+  * [ ] [Automated Feature Selection](https://towardsdatascience.com/automated-feature-engineering-in-python-99baf11cc219) 
   * AV. 
     * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)  
     * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email)
@@ -54,7 +56,8 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Semantic Segmentation using Deep learning](https://medium.com/nanonets/how-to-do-image-segmentation-using-deep-learning-c673cc5862ef)
     * [ ] [Deep Learning Infra based on docker](https://becominghuman.ai/how-to-build-a-deep-learning-server-based-on-docker-bea70b8bd2c7)    
     * [ ] [Visual Recognition and NLP ](https://medium.com/mlreview/multi-modal-methods-part-one-49361832bc7e) 
-    * [ ] [Key Lessons from ANG's Deep Learning Specialization](https://towardsdatascience.com/deep-learning-specialization-by-andrew-ng-21-lessons-learned-15ffaaef627c)
+    * [ ] [Key Lessons from ANG's Deep Learning Specialization](https://towardsdatascience.com/deep-learning-specialization-by-andrew-ng-21-lessons-learned-15ffaaef627c)  
+    * [ ] [Practical advice on building Deep NWs](https://pcc.cs.byu.edu/2017/10/02/practical-advice-for-building-deep-neural-networks/)
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * [ ] [Unsupervised Learning using Deep Learning](https://www.analyticsvidhya.com/blog/2018/05/essentials-of-deep-learning-trudging-into-unsupervised-deep-learning/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
@@ -142,7 +145,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 # Spark
 * FT
     * Spark101  - https://courses.cognitiveclass.ai/courses/course-v1:BigDataUniversity+BD0211EN+2016/info  
-    * Spark201  - https://www.coursera.org/learn/scala-spark-big-data/home/welcome    
+    * Spark201  - https://www.coursera.org/learn/scala-spark-big-data/home/welcome  
+* [Databricks - Spark SQL and DF](https://docs.databricks.com/getting-started/index.html)   
 
 # Latex and Rendering Mathematical equations on GitHub  
 * Latex in Jupiter notebooks - http://data-blog.udacity.com/posts/2016/10/latex-primer/ 
