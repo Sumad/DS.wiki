@@ -30,7 +30,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [Machine Learning Blog](http://blog.datadive.net/)  
     * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
   * [ ] [Automated Feature Selection](https://towardsdatascience.com/automated-feature-engineering-in-python-99baf11cc219)   
-  * [X] [Goodhart's Lw](https://dataskeptic.com/blog/episodes/2016/goodharts-law). 
+  * [X] [Goodhart's Law](https://dataskeptic.com/blog/episodes/2016/goodharts-law). 
   * AV. 
     * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)  
     * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email)
@@ -91,7 +91,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
 
 # Visualization  
-* [ ][Dash-Interactive Web App.](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503) 
+* [ ][Dash-Interactive Web App.](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)  
+* [ ] [Alberto Cairo's Visualization Wheel for thinking Design](https://mooctools.ai.umich.edu/multimeasure/424-visualization-wheel-practice/67-structure-of-a-supercell/e84a8e8845e7535daff98956754e52ae6f3b1ffb/)
 
 
 # R
