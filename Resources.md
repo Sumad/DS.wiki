@@ -91,8 +91,13 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29  
 
 # Visualization  
-* [ ] [Dash-Interactive Web App.](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)  
-* [X] [Alberto Cairo's Visualization Wheel for thinking Design](https://mooctools.ai.umich.edu/multimeasure/424-visualization-wheel-practice/67-structure-of-a-supercell/e84a8e8845e7535daff98956754e52ae6f3b1ffb/)
+* Frameworks
+  * [ ] [Dash-Interactive Web App.](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)   
+* Blogs
+  * [X] [Alberto Cairo's Visualization Wheel for thinking Design](https://mooctools.ai.umich.edu/multimeasure/424-visualization-wheel-practice/67-structure-of-a-supercell/e84a8e8845e7535daff98956754e52ae6f3b1ffb/). 
+* Books 
+  * Edward Tufte - The Visual Display of Quantitative Information
+  * Alberto Cairo - The Functional Art. 
 
 
 # R
