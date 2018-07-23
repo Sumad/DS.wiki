@@ -104,7 +104,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Edward Tufte - The Visual Display of Quantitative Information
   * Alberto Cairo - The Functional Art. 
 * Sites. 
-  * https://www.darkhorseanalytics.com
+  * https://www.darkhorseanalytics.com. 
+  * https://github.com/d3/d3/wiki/Gallery 
 
 
 # R
