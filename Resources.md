@@ -5,7 +5,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 # Kaggle 
    * [Winning Solutions](https://www.kaggle.com/sudalairajkumar/winning-solutions-of-kaggle-competitions)
 # Supervised and Unsupervised Learning
-* Books
+* Books. 
+    * [Think Stats-Python](http://greenteapress.com/thinkstats2/html/index.html). 
     * Practitioner's guide to GLMs : CAS Anderson et al
     * GLMs for insurance rating : CAS Marl Goldburd, Anand Khare, Dan Tevet
     * Intro. to Statistical Learning
