@@ -36,9 +36,10 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [X] [Goodhart's Law](https://dataskeptic.com/blog/episodes/2016/goodharts-law). 
   * AV. 
     * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)  
-    * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email)
+    * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email). 
+    * [ ] [Dimensionality reduction approaches](https://www.analyticsvidhya.com/blog/2018/08/dimensionality-reduction-techniques-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
 * Papers  
-  * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D) 
+  * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D)  
 
 # Deep Learning   
 * Books   
