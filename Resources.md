@@ -170,7 +170,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 * FT
     * Spark101  - https://courses.cognitiveclass.ai/courses/course-v1:BigDataUniversity+BD0211EN+2016/info  
     * Spark201  - https://www.coursera.org/learn/scala-spark-big-data/home/welcome  
-* [Databricks - Spark SQL and DF](https://docs.databricks.com/getting-started/index.html)   
+* [Databricks - Spark SQL and DF](https://docs.databricks.com/getting-started/index.html)  
+* [] [UDFs](https://changhsinlee.com/pyspark-udf/)    
 
 # Latex and Rendering Mathematical equations on GitHub  
 * Latex in Jupiter notebooks - http://data-blog.udacity.com/posts/2016/10/latex-primer/ 
