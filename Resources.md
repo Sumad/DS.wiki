@@ -86,6 +86,9 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [X] [McKinsey paper on applications of deep learning](https://www.mckinsey.com/featured-insights/artificial-intelligence/notes-from-the-ai-frontier-applications-and-value-of-deep-learning) 
   * [X] [Executives guide to AI](https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/an-executives-guide-to-ai)
 
+* Sites. 
+  * http://zacklipton.com
+
     
 # Natural Language Processing   
 * Courses  
