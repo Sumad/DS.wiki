@@ -6,7 +6,7 @@ These resources should be covered in time boxed projects.We should be able to cr
    * [Winning Solutions](https://www.kaggle.com/sudalairajkumar/winning-solutions-of-kaggle-competitions). 
    * ML for insights  
      * [ ] [Day1 - Permutation Feature Importance](https://www.kaggle.com/samba101/permutation-importance/edit)
-       * [ ][eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features) 
+       * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features) 
 # Supervised and Unsupervised Learning
 * Books. 
     * [Think Stats-Python](http://greenteapress.com/thinkstats2/html/index.html). 
