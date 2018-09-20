@@ -40,7 +40,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * AV. 
     * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)  
     * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email). 
-    * [ ] [Dimensionality reduction approaches](https://www.analyticsvidhya.com/blog/2018/08/dimensionality-reduction-techniques-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
+    * [ ] [Dimensionality reduction approaches](https://www.analyticsvidhya.com/blog/2018/08/dimensionality-reduction-techniques-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29) 
+    * [ ][Unique aspects of Time Series Modeling] (https://towardsdatascience.com/3-facts-about-time-series-forecasting-that-surprise-experienced-machine-learning-practitioners-69c18ee89387) 
 * Papers  
   * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D)  
 
