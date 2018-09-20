@@ -6,7 +6,9 @@ These resources should be covered in time boxed projects.We should be able to cr
    * [Winning Solutions](https://www.kaggle.com/sudalairajkumar/winning-solutions-of-kaggle-competitions). 
    * ML for insights  
      * [ ] [Day1 - Permutation Feature Importance](https://www.kaggle.com/samba101/permutation-importance/edit)
-       * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features) 
+       * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features)  
+     * [ ] [Partial Dependence Plots](https://www.kaggle.com/dansbecker/partial-plots utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights)
+       * [PDPbox](https://pdpbox.readthedocs.io/en/latest/)
 # Supervised and Unsupervised Learning
 * Books. 
     * [Think Stats-Python](http://greenteapress.com/thinkstats2/html/index.html). 
@@ -45,8 +47,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Papers  
   * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D)  
 * Cheat Sheets 
-  * [Stanford SL cheat sheet] (https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-supervised-learning) 
-  * [Stanford USL cheat sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-unsupervised-learning) 
+  * [ ] [Stanford SL cheat sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-supervised-learning) 
+  * [ ] [Stanford USL cheat sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-unsupervised-learning) 
 
 # Deep Learning   
 * Books   
@@ -73,8 +75,6 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/). 
     * [ ] [Mask RCNN Model for car damage detection](https://www.analyticsvidhya.com/blog/2018/07/building-mask-r-cnn-model-detecting-damage-cars-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/  
-* Cheat Sheets 
-  * [Stanford Cheat Sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-deep-learning#nn)   
    
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
@@ -99,6 +99,9 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Sites. 
   * http://zacklipton.com
 
+* Cheat Sheets 
+  * [ ] [Stanford Cheat Sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-deep-learning#nn)   
+
     
 # Natural Language Processing   
 * Courses  
@@ -109,6 +112,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29   
 * Papers. 
   * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)
+* Blogs 
+  * [ ] [H2O Automated Feature Engineering](https://blog.h2o.ai/2018/09/automatic-feature-engineering-text-analytics-latest-addition-kaggle-grandmasters-recipes/)
 
 # Visualization  
 * Frameworks
