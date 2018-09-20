@@ -7,7 +7,7 @@ These resources should be covered in time boxed projects.We should be able to cr
    * ML for insights  
      * [ ] [Day1 - Permutation Feature Importance](https://www.kaggle.com/samba101/permutation-importance/edit)
        * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features)   
-     * [ ] [Day2 - Partial Dependence Plots](https://www.kaggle.com/dansbecker/partial-plots utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
+     * [ ] [Day2 - Partial Dependence Plots](https://www.kaggle.com/dansbecker/partial-plots?utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
        * [ ] [PDPbox](https://pdpbox.readthedocs.io/en/latest/)
 # Supervised and Unsupervised Learning
 * Books. 
@@ -49,6 +49,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Cheat Sheets 
   * [ ] [Stanford SL cheat sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-supervised-learning) 
   * [ ] [Stanford USL cheat sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-unsupervised-learning) 
+  * [ ] [Cheat sheet for metrics and tips,tricks](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks)
 
 # Deep Learning   
 * Books   
