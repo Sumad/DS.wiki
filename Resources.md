@@ -6,8 +6,8 @@ These resources should be covered in time boxed projects.We should be able to cr
    * [Winning Solutions](https://www.kaggle.com/sudalairajkumar/winning-solutions-of-kaggle-competitions). 
    * ML for insights  
      * [ ] [Day1 - Permutation Feature Importance](https://www.kaggle.com/samba101/permutation-importance/edit)
-       * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features)  
-     * [ ] [Partial Dependence Plots](https://www.kaggle.com/dansbecker/partial-plots utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
+       * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features)   
+     * [ ] [Day2 - Partial Dependence Plots](https://www.kaggle.com/dansbecker/partial-plots utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
        * [ ] [PDPbox](https://pdpbox.readthedocs.io/en/latest/)
 # Supervised and Unsupervised Learning
 * Books. 
