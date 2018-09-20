@@ -41,9 +41,12 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)  
     * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email). 
     * [ ] [Dimensionality reduction approaches](https://www.analyticsvidhya.com/blog/2018/08/dimensionality-reduction-techniques-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29) 
-    * [ ][Unique aspects of Time Series Modeling] (https://towardsdatascience.com/3-facts-about-time-series-forecasting-that-surprise-experienced-machine-learning-practitioners-69c18ee89387) 
+    * [ ] [How Time Series Modeling is different than other ML techniques] (https://towardsdatascience.com/3-facts-about-time-series-forecasting-that-surprise-experienced-machine-learning-practitioners-69c18ee89387) 
 * Papers  
   * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D)  
+* Cheat Sheets 
+  * [Stanford SL cheat sheet] (https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-supervised-learning) 
+  * [Stanford USL cheat sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-unsupervised-learning) 
 
 # Deep Learning   
 * Books   
@@ -69,7 +72,9 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Practical advice on building Deep NWs](https://pcc.cs.byu.edu/2017/10/02/practical-advice-for-building-deep-neural-networks/) 
     * [ ] [Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/). 
     * [ ] [Mask RCNN Model for car damage detection](https://www.analyticsvidhya.com/blog/2018/07/building-mask-r-cnn-model-detecting-damage-cars-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
-    * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/ 
+    * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/  
+* Cheat Sheets 
+  * [Stanford Cheat Sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-deep-learning#nn)   
    
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
