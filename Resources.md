@@ -8,7 +8,9 @@ These resources should be covered in time boxed projects.We should be able to cr
      * [ ] [Day1 - Permutation Feature Importance](https://www.kaggle.com/samba101/permutation-importance/edit)
        * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features)   
      * [ ] [Day2 - Partial Dependence Plots](https://www.kaggle.com/dansbecker/partial-plots?utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
-       * [ ] [PDPbox](https://pdpbox.readthedocs.io/en/latest/)
+       * [ ] [PDPbox](https://pdpbox.readthedocs.io/en/latest/). 
+     * [ ] [Day3 - Shapley Additive Explainations](https://www.kaggle.com/dansbecker/shap-values?utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
+       * [ ] [Shap library](https://github.com/slundberg/shap) 
 # Supervised and Unsupervised Learning
 * Books. 
     * [Think Stats-Python](http://greenteapress.com/thinkstats2/html/index.html). 
