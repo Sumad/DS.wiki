@@ -45,7 +45,10 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)  
     * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email). 
     * [ ] [Dimensionality reduction approaches](https://www.analyticsvidhya.com/blog/2018/08/dimensionality-reduction-techniques-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29) 
-    * [ ] [How Time Series Modeling is different than other ML techniques] (https://towardsdatascience.com/3-facts-about-time-series-forecasting-that-surprise-experienced-machine-learning-practitioners-69c18ee89387) 
+    * [ ] [How Time Series Modeling is different than other ML techniques] (https://towardsdatascience.com/3-facts-about-time-series-forecasting-that-surprise-experienced-machine-learning-practitioners-69c18ee89387)  
+  * Kaggle 
+    * [ ] [Hourly forecasting with prophet](https://www.kaggle.com/robikscube/hourly-time-series-forecasting-with-prophet). 
+    * [ ] [Random Forest Demystified](https://www.kaggle.com/akashram/demystify-the-random-forest)
 * Papers  
   * [ ] [Empirical Comparison of Supervised learning algos](https://www.cs.cornell.edu/~caruana/ctp/ct.papers/caruana.icml06.pdf?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bn2GveAfTS9qEupI8KNxOqg%3D%3D)  
 * Cheat Sheets 
@@ -81,7 +84,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Kaggle 
     * [ ] [How auto-encoders work](https://www.kaggle.com/shivamb/how-autoencoders-work-intro-and-usecases) 
     * [ ] [3-D Convolutions](https://www.kaggle.com/shivamb/3d-convolutions-understanding-and-implementation)
-   
+    * [ ] [RNN for stock prediction](https://www.kaggle.com/ptheru/google-stock-price-prediction-rnn)
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * [ ] [Unsupervised Learning using Deep Learning](https://www.analyticsvidhya.com/blog/2018/05/essentials-of-deep-learning-trudging-into-unsupervised-deep-learning/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
