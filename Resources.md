@@ -10,7 +10,7 @@ These resources should be covered in time boxed projects.We should be able to cr
      * [ ] [Day2 - Partial Dependence Plots](https://www.kaggle.com/dansbecker/partial-plots?utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
        * [ ] [PDPbox](https://pdpbox.readthedocs.io/en/latest/). 
      * [ ] [Day3 - Shapley Additive Explainations](https://www.kaggle.com/dansbecker/shap-values?utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
-       * [ ] [Shap library](https://github.com/slundberg/shap) 
+       * [ ] [Shap library](https://github.com/slundberg/shap)  
 # Supervised and Unsupervised Learning
 * Books. 
     * [Think Stats-Python](http://greenteapress.com/thinkstats2/html/index.html). 
@@ -78,6 +78,9 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/). 
     * [ ] [Mask RCNN Model for car damage detection](https://www.analyticsvidhya.com/blog/2018/07/building-mask-r-cnn-model-detecting-damage-cars-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/  
+  * Kaggle 
+    * [ ] [How auto-encoders work](https://www.kaggle.com/shivamb/how-autoencoders-work-intro-and-usecases) 
+    * [ ] [3-D Convolutions](https://www.kaggle.com/shivamb/3d-convolutions-understanding-and-implementation)
    
   * AV  
     * [ ] [Visualizing CNN](https://www.analyticsvidhya.com/blog/2018/03/essentials-of-deep-learning-visualizing-convolutional-neural-networks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
