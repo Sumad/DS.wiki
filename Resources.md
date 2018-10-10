@@ -122,7 +122,8 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Papers. 
   * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)
 * Blogs 
-  * [ ] [H2O Automated Text Feature Engineering](https://blog.h2o.ai/2018/09/automatic-feature-engineering-text-analytics-latest-addition-kaggle-grandmasters-recipes/)
+  * [ ] [H2O Automated Text Feature Engineering](https://blog.h2o.ai/2018/09/automatic-feature-engineering-text-analytics-latest-addition-kaggle-grandmasters-recipes/) 
+  * [ ] [Word embeddings using NNs](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526)
 
 # Visualization  
 * Frameworks
