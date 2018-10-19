@@ -116,6 +116,9 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Courses  
 * Books  
   * https://www.researchgate.net/publication/220691633_Natural_Language_Processing_with_Python  
+* Libraries 
+  * [ ] [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy/blob/master/fuzzywuzzy/fuzz.py) 
+    * [Working of Sequence Matcher](https://stackoverflow.com/questions/35517353/how-does-pythons-sequencematcher-work)
 * Articles and Blogs  
 * Web References  
   * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29   
