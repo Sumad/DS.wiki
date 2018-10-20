@@ -62,6 +62,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] Neural Networks Intro : http://www.dkriesel.com/_media/science/neuronalenetze-en-zeta2-2col-dkrieselcom.pdf  
   * [ ] http://www.deeplearningbook.org/  
   * [ ] http://neuralnetworksanddeeplearning.com/  
+  * [Collection of books](https://www.analyticsvidhya.com/blog/2018/10/read-books-for-beginners-machine-learning-artificial-intelligence/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
 * Trainings  
   * [ ] Coursera Specialization : https://www.coursera.org/specializations/deep-learning  
     * [ ] Notes: https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng  
@@ -80,7 +81,8 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Practical advice on building Deep NWs](https://pcc.cs.byu.edu/2017/10/02/practical-advice-for-building-deep-neural-networks/) 
     * [ ] [Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/). 
     * [ ] [Mask RCNN Model for car damage detection](https://www.analyticsvidhya.com/blog/2018/07/building-mask-r-cnn-model-detecting-damage-cars-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
-    * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/  
+    * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/   
+    * [ ] [Inception network paper](https://www.analyticsvidhya.com/blog/2018/10/understanding-inception-network-from-scratch/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
   * Kaggle 
     * [ ] [How auto-encoders work](https://www.kaggle.com/shivamb/how-autoencoders-work-intro-and-usecases) 
     * [ ] [3-D Convolutions](https://www.kaggle.com/shivamb/3d-convolutions-understanding-and-implementation)
