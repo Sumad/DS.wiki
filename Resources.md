@@ -122,8 +122,17 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy/blob/master/fuzzywuzzy/fuzz.py) 
     * [Working of Sequence Matcher](https://stackoverflow.com/questions/35517353/how-does-pythons-sequencematcher-work)
 * Articles and Blogs  
+  * [ ] [NLP test](https://www.analyticsvidhya.com/blog/2017/07/30-questions-test-data-scientist-natural-language-processing-solution-skilltest-nlp/)
   * [ ] [Feature extraction from text and key NLP use cases](https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/)
-  * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29   
+  * [ ] [Spacy tutorial, comparison with nltk and CoreNLP](https://www.analyticsvidhya.com/blog/2017/04/natural-language-processing-made-easy-using-spacy-%E2%80%8Bin-python/)
+  * [ ] [Key NLP tasks](https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
+  * [ ] [Computational Linguistics, Dependency Trees](https://www.analyticsvidhya.com/blog/2017/12/introduction-computational-linguistics-dependency-trees/)   
+  * [ ][Great reference on text feature engineering and applying linear models to CNNs RNNS LSTMm](https://www.analyticsvidhya.com/blog/2018/04/a-comprehensive-guide-to-understand-and-implement-text-classification-in-python/) 
+  * [ ] [Topic modeling online reviews using LDA](https://www.analyticsvidhya.com/blog/2018/10/mining-online-reviews-topic-modeling-lda/)
+  * [ ][ANNs for word embeddings](https://www.analyticsvidhya.com/blog/2018/04/introductory-guide-understand-how-anns-conceptualize-new-ideas/)
+  * [ ] [NLP Challenge winning solution](https://www.analyticsvidhya.com/blog/2018/09/the-winning-approaches-from-codefest-2018-nlp-computer-vision-and-machine-learning/) 
+  * [ ] [Intro to sequence to sequence models with identified use cases](https://www.analyticsvidhya.com/blog/2018/04/sequence-modelling-an-introduction-with-practical-use-cases/)
+  * [ ] [Conditional Random Fields for entity recognition, comparison with HMM and MEMM, use of labeling data](https://www.analyticsvidhya.com/blog/2018/08/nlp-guide-conditional-random-fields-text-classification/)  
 * Papers. 
   * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)
 * Blogs 
