@@ -121,8 +121,10 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Libraries 
   * [ ] [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy/blob/master/fuzzywuzzy/fuzz.py) 
     * [Working of Sequence Matcher](https://stackoverflow.com/questions/35517353/how-does-pythons-sequencematcher-work)
-* Articles and Blogs  
-* Web References  
+* Articles and Blogs 
+  * [ ] [Feature extraction from text and key NLP use cases](https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/) 
+  * [ ] [Understanding Word Embeddings](https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/)
+  * [ ] [FastText from Facebook for word representation](https://www.analyticsvidhya.com/blog/2017/07/word-representations-text-classification-using-fasttext-nlp-facebook/)
   * [ ] https://www.analyticsvidhya.com/blog/2017/10/essential-nlp-guide-data-scientists-top-10-nlp-tasks/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29   
 * Papers. 
   * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)
