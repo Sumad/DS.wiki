@@ -4,6 +4,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 
 # Kaggle 
    * [Winning Solutions](https://www.kaggle.com/sudalairajkumar/winning-solutions-of-kaggle-competitions). 
+   * [] [Solution Overview] (https://towardsdatascience.com/my-secret-sauce-to-be-in-top-2-of-a-kaggle-competition-57cff0677d3c)
    * ML for insights  
      * [ ] [Day1 - Permutation Feature Importance](https://www.kaggle.com/samba101/permutation-importance/edit)
        * [ ] [eli5 library](https://eli5.readthedocs.io/en/latest/overview.html#features)   
@@ -134,7 +135,10 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [Intro to sequence to sequence models with identified use cases](https://www.analyticsvidhya.com/blog/2018/04/sequence-modelling-an-introduction-with-practical-use-cases/)
   * [ ] [Conditional Random Fields for entity recognition, comparison with HMM and MEMM, use of labeling data](https://www.analyticsvidhya.com/blog/2018/08/nlp-guide-conditional-random-fields-text-classification/)   
 * Papers. 
-  * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)
+  * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)   
+  * [ ] [Google's AdaNet](http://proceedings.mlr.press/v70/cortes17a.html)  
+  * [ ] [Google' Transformer - DNN for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)     
+  * [ ] [Google's BERT](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html)  
 * Blogs 
   * [ ] [H2O Automated Text Feature Engineering](https://blog.h2o.ai/2018/09/automatic-feature-engineering-text-analytics-latest-addition-kaggle-grandmasters-recipes/) 
   * [ ] [Word embeddings using NNs](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526)
