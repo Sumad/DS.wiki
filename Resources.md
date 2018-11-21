@@ -83,7 +83,8 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/). 
     * [ ] [Mask RCNN Model for car damage detection](https://www.analyticsvidhya.com/blog/2018/07/building-mask-r-cnn-model-detecting-damage-cars-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/   
-    * [ ] [Inception network paper](https://www.analyticsvidhya.com/blog/2018/10/understanding-inception-network-from-scratch/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)
+    * [ ] [Inception network paper](https://www.analyticsvidhya.com/blog/2018/10/understanding-inception-network-from-scratch/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
+    * * [ ] [Google's AdaNet](http://proceedings.mlr.press/v70/cortes17a.html)   
   * Kaggle 
     * [ ] [How auto-encoders work](https://www.kaggle.com/shivamb/how-autoencoders-work-intro-and-usecases) 
     * [ ] [3-D Convolutions](https://www.kaggle.com/shivamb/3d-convolutions-understanding-and-implementation)
@@ -135,8 +136,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [Intro to sequence to sequence models with identified use cases](https://www.analyticsvidhya.com/blog/2018/04/sequence-modelling-an-introduction-with-practical-use-cases/)
   * [ ] [Conditional Random Fields for entity recognition, comparison with HMM and MEMM, use of labeling data](https://www.analyticsvidhya.com/blog/2018/08/nlp-guide-conditional-random-fields-text-classification/)   
 * Papers. 
-  * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)   
-  * [ ] [Google's AdaNet](http://proceedings.mlr.press/v70/cortes17a.html)  
+  * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)    
   * [ ] [Google' Transformer - DNN for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)     
   * [ ] [Google's BERT](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html)  
 * Blogs 
