@@ -140,7 +140,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [Google' Transformer - DNN for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)     
   * [ ] [Google's BERT](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html)  
   * [  ] [Large scale name matching of data sets/ large matrix multiplication in pyspark](https://medium.com/@rantav/large-scale-matrix-multiplication-with-pyspark-or-how-to-match-two-large-datasets-of-company-1be4b1b2871e)   
-  * [ ] [JARO Distance](https://rosettacode.org/wiki/Jaro_distance#Python) 
+  * [ ] [JARO Distance](https://rosettacode.org/wiki/Jaro_distance#Python)  
+  * [ ] [Entity resolution using ML/ claims to comparable performance to DNN](https://arxiv.org/pdf/1810.12125v1.pdf)  
 * Blogs 
   * [ ] [H2O Automated Text Feature Engineering](https://blog.h2o.ai/2018/09/automatic-feature-engineering-text-analytics-latest-addition-kaggle-grandmasters-recipes/) 
   * [ ] [Word embeddings using NNs](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526)
