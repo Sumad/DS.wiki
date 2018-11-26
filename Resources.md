@@ -13,8 +13,8 @@ These resources should be covered in time boxed projects.We should be able to cr
      * [ ] [Day3 - Shapley Additive Explainations](https://www.kaggle.com/dansbecker/shap-values?utm_medium=email&utm_source=mailchimp&utm_campaign=ml4insights) 
        * [ ] [Shap library](https://github.com/slundberg/shap)  
 # Supervised and Unsupervised Learning. 
-# Githubs 
-  * [ ][Inspiring Python implementations of algorithms ](https://xavierbourretsicotte.github.io). 
+  * Githubs  
+    * [ ] [Inspiring Python implementations of algorithms ](https://xavierbourretsicotte.github.io). 
 * Books. 
     * [Think Stats-Python](http://greenteapress.com/thinkstats2/html/index.html). 
     * Practitioner's guide to GLMs : CAS Anderson et al
