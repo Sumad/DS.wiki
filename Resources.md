@@ -43,7 +43,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [Machine Learning Blog](http://blog.datadive.net/)  
     * [ ] [Feature selection in linear models](http://blog.datadive.net/selecting-good-features-part-ii-linear-models-and-regularization/)    
   * [ ] [Automated Feature Selection](https://towardsdatascience.com/automated-feature-engineering-in-python-99baf11cc219)   
-  * [X] [Goodhart's Law](https://dataskeptic.com/blog/episodes/2016/goodharts-law). 
+  * [X] [Goodhart's Law](https://dataskeptic.com/blog/episodes/2016/goodharts-law).  
+  * [ ] [Matrix Factorization Explained in Recommender Systems](http://nicolas-hug.com/blog/matrix_facto_1). 
   * AV. 
     * [ ] [Lasso and Ridge explained](https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/)  
     * [ ] [Ensemble learning in Python](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/?utm_source=sendinblue&utm_campaign=August_2018_newsletter&utm_medium=email). 
