@@ -107,7 +107,10 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Building a NN from scratch](http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/) 
   * Stackoverflow. 
     * [ ] [Why Normalize Images](https://stats.stackexchange.com/questions/211436/why-do-we-normalize-images-by-subtracting-the-datasets-image-mean-and-not-the-c) 
-  * [ ] [Building Deep Learning Infrastructure](https://blog.openai.com/infrastructure-for-deep-learning/)  
+  * KdNuggets  
+    * [ ] [Major advances in Deep Learning in 2018](https://www.kdnuggets.com/2018/12/deep-learning-major-advances-review.html). 
+  * [ ] [Building Deep Learning Infrastructure](https://blog.openai.com/infrastructure-for-deep-learning/)   
+ 
 * Deep Learning Datasets
   * [Datasets](https://www.analyticsvidhya.com/blog/2018/03/comprehensive-collection-deep-learning-datasets/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
 * Papers  
@@ -150,7 +153,8 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [Entity resolution using ML/ claims to comparable performance to DNN](https://arxiv.org/pdf/1810.12125v1.pdf)  
 * Blogs 
   * [ ] [H2O Automated Text Feature Engineering](https://blog.h2o.ai/2018/09/automatic-feature-engineering-text-analytics-latest-addition-kaggle-grandmasters-recipes/) 
-  * [ ] [Word embeddings using NNs](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526)
+  * [ ] [Word embeddings using NNs](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526). 
+  * [ ] [NL Breakthrough beyond word vectors](https://www.kdnuggets.com/2018/12/nlp-imagenet-moment.html). 
 
 # Visualization  
 * Frameworks
