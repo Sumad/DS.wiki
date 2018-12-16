@@ -254,7 +254,9 @@ These resources should be covered in time boxed projects.We should be able to cr
 * FCAS Book - http://www.casact.org/pubs/monographs/papers/02-Bahnemann.pdf
 * IIM M1 and M4 with books, notes, exercises
  
-
+# Graph Algorithms 
+  * [ ] [Connected Components useful to resolve identity using graph models](https://becominghuman.ai/to-all-data-scientists-the-one-graph-algorithm-you-need-to-know-59178dbb1ec2). 
+  * [ ] [Graphs in Python](https://www.python-course.eu/graphs_python.php). 
 # Probabilistic Graphical Learning Models  
 * Courses  
 * Books  
