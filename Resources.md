@@ -2,6 +2,8 @@
 Resources would be books, papers, courses. These resources would help in enhancing one or more of the knowledge areas.
 These resources should be covered in time boxed projects.We should be able to create a project with each resource mentioned.
 
+# Deep learning papers with code 
+  * https://paperswithcode.com. 
 # Kaggle 
    * [Winning Solutions](https://www.kaggle.com/sudalairajkumar/winning-solutions-of-kaggle-competitions). 
    * [ ] [Solution Overview] (https://towardsdatascience.com/my-secret-sauce-to-be-in-top-2-of-a-kaggle-competition-57cff0677d3c)
