@@ -163,7 +163,9 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Frameworks
   * [ ] [Dash-Interactive Web App.](https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503)   
 * Blogs
-  * [X] [Alberto Cairo's Visualization Wheel for thinking Design](https://mooctools.ai.umich.edu/multimeasure/424-visualization-wheel-practice/67-structure-of-a-supercell/e84a8e8845e7535daff98956754e52ae6f3b1ffb/). 
+  * [X] [Alberto Cairo's Visualization Wheel for thinking Design](https://mooctools.ai.umich.edu/multimeasure/424-visualization-wheel-practice/67-structure-of-a-supercell/e84a8e8845e7535daff98956754e52ae6f3b1ffb/).  
+  * [ ] [Visualize multidimensional data](https://towardsdatascience.com/the-art-of-effective-visualization-of-multi-dimensional-data-6c7202990c57).   
+  * [ ] [Grammar of Graphics for Viz](https://towardsdatascience.com/a-comprehensive-guide-to-the-grammar-of-graphics-for-effective-visualization-of-multi-dimensional-1f92b4ed4149).  
 * Books 
   * Edward Tufte - The Visual Display of Quantitative Information
   * Alberto Cairo - The Functional Art. 
