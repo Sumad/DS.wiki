@@ -136,6 +136,7 @@ These resources should be covered in time boxed projects.We should be able to cr
 * Libraries 
   * [ ] [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy/blob/master/fuzzywuzzy/fuzz.py) 
     * [Working of Sequence Matcher](https://stackoverflow.com/questions/35517353/how-does-pythons-sequencematcher-work)
+  * [ ] [AllenNLP](https://allennlp.org). 
 * Articles and Blogs  
   * [ ] [NLP test](https://www.analyticsvidhya.com/blog/2017/07/30-questions-test-data-scientist-natural-language-processing-solution-skilltest-nlp/)
   * [ ] [Feature extraction from text and key NLP use cases](https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/)
