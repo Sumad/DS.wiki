@@ -94,7 +94,8 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Mask RCNN Model for car damage detection](https://www.analyticsvidhya.com/blog/2018/07/building-mask-r-cnn-model-detecting-damage-cars-python/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
     * http://approximatelycorrect.com/2016/11/07/the-foundations-of-algorithmic-bias/   
     * [ ] [Inception network paper](https://www.analyticsvidhya.com/blog/2018/10/understanding-inception-network-from-scratch/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29)  
-    * * [ ] [Google's AdaNet](http://proceedings.mlr.press/v70/cortes17a.html)   
+    * [ ] [Google's AdaNet](http://proceedings.mlr.press/v70/cortes17a.html)  
+    * [ ] [Neural Differential Equations for Time Series Predictions] (https://www.youtube.com/watch?v=AD3K8j12EIE)   
   * Kaggle 
     * [ ] [How auto-encoders work](https://www.kaggle.com/shivamb/how-autoencoders-work-intro-and-usecases) 
     * [ ] [3-D Convolutions](https://www.kaggle.com/shivamb/3d-convolutions-understanding-and-implementation)
