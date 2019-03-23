@@ -162,7 +162,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [H2O Automated Text Feature Engineering](https://blog.h2o.ai/2018/09/automatic-feature-engineering-text-analytics-latest-addition-kaggle-grandmasters-recipes/) 
   * [ ] [Word embeddings using NNs](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526). 
   * [ ] [NL Breakthrough beyond word vectors](https://www.kdnuggets.com/2018/12/nlp-imagenet-moment.html).  
-  * [ ] [great NLP pertained models][https://www.analyticsvidhya.com/blog/2019/03/pretrained-models-get-started-nlp/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29](https://github.com/Sumad/DS). 
+  * [ ] [great NLP pertained models](https://www.analyticsvidhya.com/blog/2019/03/pretrained-models-get-started-nlp/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29](https://github.com/Sumad/DS). 
 
 # Visualization  
 * Frameworks
