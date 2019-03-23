@@ -155,7 +155,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)    
   * [ ] [Google' Transformer - DNN for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)     
   * [ ] [Google's BERT](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html)  
-  * [  ] [Large scale name matching of data sets/ large matrix multiplication in pyspark](https://medium.com/@rantav/large-scale-matrix-multiplication-with-pyspark-or-how-to-match-two-large-datasets-of-company-1be4b1b2871e)   
+  * [ ] [Large scale name matching of data sets/ large matrix multiplication in pyspark](https://medium.com/@rantav/large-scale-matrix-multiplication-with-pyspark-or-how-to-match-two-large-datasets-of-company-1be4b1b2871e)   
   * [ ] [JARO Distance](https://rosettacode.org/wiki/Jaro_distance#Python)  
   * [ ] [Entity resolution using ML/ claims to comparable performance to DNN](https://arxiv.org/pdf/1810.12125v1.pdf)  
 * Blogs 
