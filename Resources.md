@@ -28,7 +28,9 @@ These resources should be covered in time boxed projects.We should be able to cr
     * Intro. to Statistical Learning
     * Kuhn_Johnson_Applied Predictive Modeling  
     * Feature Engineering - http://www.feat.engineering/
-    * Recommendation System (Collaborative filtering) - http://guidetodatamining.com/  
+    * Recommendation System (Collaborative filtering) - http://guidetodatamining.com/   
+* Stackoverflow
+  * [] [Early stopping in Grid Search](https://stackoverflow.com/questions/43866284/grid-search-and-early-stopping-using-cross-validation-with-xgboost-in-scikit-lea)  
 * FT  
     * SL101, SL102
     * USL101, USL102, USL103
