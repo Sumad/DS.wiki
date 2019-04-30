@@ -20,6 +20,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Githubs  
     * [ ] [Inspiring Python implementations of algorithms ](https://xavierbourretsicotte.github.io). 
     * [ ] [Learning from imbalanced data - python library](https://imbalanced-learn.org/en/stable/index.html). 
+    * [ ] [HyperParameters Optimization](https://github.com/hyperopt/hyperopt) 
 * Books. 
     * [Think Stats-Python](http://greenteapress.com/thinkstats2/html/index.html). 
     * Practitioner's guide to GLMs : CAS Anderson et al
