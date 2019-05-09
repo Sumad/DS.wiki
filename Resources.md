@@ -43,6 +43,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] https://medium.com/@Laurae2  
   * [ ] [Tree Ensembles, Missing values and Collinearity](https://medium.com/data-design/ensembles-of-tree-based-models-why-correlated-features-do-not-trip-them-and-why-na-matters-7658f4752e1b)   
   * [xgboost and light gbm comparison](https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86)   
+  * [ ] [blog on fast.ai techniques](https://blog.floydhub.com/ten-techniques-from-fast-ai/)
   * [ ] [Google's ML best practices](https://developers.google.com/machine-learning/rules-of-ml/)  
   * [ ] [ML trends 2017](https://speakerdeck.com/szilard/machine-learning-trends-in-2017-budapest-data-christmas-dec-2017)  
   * [ ] [GBM in R ](https://speakerdeck.com/szilard/gradient-boosting-machines-gbm-in-r-r-ladies-budapest-meetup-january-2018)    
