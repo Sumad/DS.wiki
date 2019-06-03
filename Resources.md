@@ -160,6 +160,9 @@ These resources should be covered in time boxed projects.We should be able to cr
   * Topic Modeling Resources 
     * [Probabilistic Graphical Models learning plan reference](http://www.cs.cmu.edu/~epxing/Class/10708-16/lecture.html)   
     * [ ] [David Blei Talk](https://www.youtube.com/watch?v=FkckgwMHP2s) 
+    * [ ] [Vivid intro to Topic Models](https://www.youtube.com/watch?v=3mHy4OSyRf0) 
+    * [ ] [Video lectures explaining Dirichlet Process](http://videolectures.net/Top/Computer_Science/Machine_Learning/Bayesian_Learning/Dirichlet_Processes/). 
+    * [ ] [Blog summarizing LSA, pLSA, LDA, LDA2vec](https://medium.com/nanonets/topic-modeling-with-lsa-psla-lda-and-lda2vec-555ff65b0b05)
 * Papers. 
   * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)    
   * [ ] [Google' Transformer - DNN for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)     
