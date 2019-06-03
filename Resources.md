@@ -156,7 +156,10 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [ANNs for word embeddings](https://www.analyticsvidhya.com/blog/2018/04/introductory-guide-understand-how-anns-conceptualize-new-ideas/)
   * [ ] [NLP Challenge winning solution](https://www.analyticsvidhya.com/blog/2018/09/the-winning-approaches-from-codefest-2018-nlp-computer-vision-and-machine-learning/) 
   * [ ] [Intro to sequence to sequence models with identified use cases](https://www.analyticsvidhya.com/blog/2018/04/sequence-modelling-an-introduction-with-practical-use-cases/)
-  * [ ] [Conditional Random Fields for entity recognition, comparison with HMM and MEMM, use of labeling data](https://www.analyticsvidhya.com/blog/2018/08/nlp-guide-conditional-random-fields-text-classification/)   
+  * [ ] [Conditional Random Fields for entity recognition, comparison with HMM and MEMM, use of labeling data](https://www.analyticsvidhya.com/blog/2018/08/nlp-guide-conditional-random-fields-text-classification/) 
+  * Topic Modeling Resources 
+    * [Probabilistic Graphical Models learning plan reference](http://www.cs.cmu.edu/~epxing/Class/10708-16/lecture.html)   
+    * [ ] [David Blei Talk](https://www.youtube.com/watch?v=FkckgwMHP2s) 
 * Papers. 
   * [ ] [Test segmentation on semantic word embeddings](https://arxiv.org/pdf/1503.05543.pdf)    
   * [ ] [Google' Transformer - DNN for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)     
