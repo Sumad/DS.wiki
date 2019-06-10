@@ -156,6 +156,7 @@ These resources should be covered in time boxed projects.We should be able to cr
   * [ ] [ANNs for word embeddings](https://www.analyticsvidhya.com/blog/2018/04/introductory-guide-understand-how-anns-conceptualize-new-ideas/) 
   * [ ] [Understanding Word Embeddings](https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/?utm_source=blog&utm_medium=top-pretrained-models-nlp-article) 
   * [ ] [Examples of creating embedding and visualizing using t-SNE](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526). 
+  * [ ] [Understanding language models -ODSC talk ](https://www.youtube.com/watch?v=4fMwu7K3HmQ)  
   * [ ] [NLP Challenge winning solution](https://www.analyticsvidhya.com/blog/2018/09/the-winning-approaches-from-codefest-2018-nlp-computer-vision-and-machine-learning/) 
   * [ ] [Intro to sequence to sequence models with identified use cases](https://www.analyticsvidhya.com/blog/2018/04/sequence-modelling-an-introduction-with-practical-use-cases/)
   * [ ] [Conditional Random Fields for entity recognition, comparison with HMM and MEMM, use of labeling data](https://www.analyticsvidhya.com/blog/2018/08/nlp-guide-conditional-random-fields-text-classification/) 
