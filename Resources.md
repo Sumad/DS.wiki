@@ -115,6 +115,7 @@ These resources should be covered in time boxed projects.We should be able to cr
     * [ ] [Transfer learning in Kaggle - Image classification](https://blogs.technet.microsoft.com/machinelearning/2018/02/22/22-minutes-to-2nd-place-in-a-kaggle-competition-with-deep-learning-azure/)  
     * [ ] [APIs and 5 APIs to know in data science ](https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-apis-application-programming-interfaces-5-apis-a-data-scientist-must-know/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+(Analytics+Vidhya)). 
     * [ ] [Information Theory in Deep Learning](https://towardsdatascience.com/must-know-information-theory-concepts-in-deep-learning-ai-e54a5da9769d) 
+    * [ ] [Loss functions](https://www.analyticsvidhya.com/blog/2019/08/detailed-guide-7-loss-functions-machine-learning-python-code/?utm_source=feedburner&utm_medium=email&utm_campaign=Feed%3A+AnalyticsVidhya+%28Analytics+Vidhya%29). 
   * Wild ML. 
     * [ ] [Building a NN from scratch](http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/) 
   * Stackoverflow. 
