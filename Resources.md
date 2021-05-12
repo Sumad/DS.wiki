@@ -140,6 +140,7 @@ These resources should be covered in time boxed projects.We should be able to cr
     
 # Natural Language Processing   
 * Courses  
+  * Regex - https://regexone.com. 
 * Books  
   * https://www.researchgate.net/publication/220691633_Natural_Language_Processing_with_Python  
 * Libraries 
