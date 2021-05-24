@@ -5,10 +5,6 @@ Note:
 * Directory structure could be created for a program in 'master', the directory is updated with the contents of the project.
 ---  
 
-## How to win DS competitions (Coursera)- https://www.coursera.org/learn/competitive-data-science/home/welcome      
-|Week 1 -6/11|Week 2 -6/18|Week 3 -6/25|Week 4 -7/2|Week 5 -7/12|    
-|---|---|---|---|---|
-| 1.5| | | | |.      
 
 ## Deep Learning Specialization Coursera   
 ### Course 1 : Neural Networks. 
